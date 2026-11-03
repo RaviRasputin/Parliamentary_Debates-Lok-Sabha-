@@ -1,0 +1,705 @@
+code_id,pid,year,item_id,straddle,matched,speaker_class,audience,header,title
+V003,MEA-1982-45,1982,MEA-1982-I0119,0,1,indian_exec,bilateral,UNITED STATES OF AMERICA,Prime Minister Indira Gandhi's Address to Foreign Policy Association and Asia Society
+V011,MEA-1979-50,1979,MEA-1979-I0133,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Shri Barua's Address at the United Nations General Assembly
+V037,MEA-1993-24,1993,MEA-1993-I0356,0,1,indian_exec,multilateral,INTERNATIONAL ORGANISATIONS/CONFERENCES,"Statement by H. E. Shri Dinesh Singh, External Affairs Mnisterat 48th Session of UNGA"
+V046,MEA-1996-2,1996,MEA-1996-I0003,0,1,indian_exec,domestic,BRAZIL,Prime Minister of India met the President of Brazil
+V047,MEA-1998-14,1998,MEA-1998-I0056,0,1,indian_exec,domestic,INDIA,Suo Moto Statement by Prime Minister Shri Atal Behari Vajpayee
+V056,MEA-1998-48,1998,MEA-1998-I0128,0,1,other,unknown,October,Volume No XLIV No 10
+V063,MEA-1999-7,1999,MEA-1999-I0026,0,1,joint,bilateral,PAKISTAN,Joint statement
+V078,MEA-1980-25,1980,MEA-1980-I0244,0,1,indian_exec,domestic,HOME AND FOREIGN AFFAIRS,Minister of External Affairs P. V. Narasimha Rao's Message to Seminar on Indian Ocean As a Zone of Peace
+V083,MEA-1998-57,1998,MEA-1998-I0148,0,1,indian_exec,multilateral,UNITED NATIONS,"Statement by H.E. Mr. Sharad Pawar, Member of Parliament, Leader of the Opposition in the Lok Sabha at the General Debate of the First Committee at New York"
+V085,MEA-1998-58,1998,MEA-1998-I0149,0,1,indian_exec,multilateral,VIETNAM,Indo-Vietnam Science & Technology Cooperation
+V090,MEA-1998-56,1998,MEA-1998-I0148,0,1,indian_exec,multilateral,UNITED NATIONS,"Statement by H.E. Mr. Sharad Pawar, Member of Parliament, Leader of the Opposition in the Lok Sabha at the General Debate of the First Committee at New York"
+V096,MEA-1999-9,1999,MEA-1999-I0027,0,1,joint,bilateral,PAKISTAN,"Lahore Declaration Following is the text of the Lahore Declaration signed by the Prime Ministers of India and Pakistan in Lahore on Feb 21, 1999:"
+V098,MEA-1998-55,1998,MEA-1998-I0148,0,1,indian_exec,multilateral,UNITED NATIONS,"Statement by H.E. Mr. Sharad Pawar, Member of Parliament, Leader of the Opposition in the Lok Sabha at the General Debate of the First Committee at New York"
+V106,MEA-1988-112,1988,MEA-1988-I0285,1,1,unknown,multilateral,INTERNATIONAL ORGANISATIONS,Nuclear Plants
+V113,MEA-1966-111,1966,MEA-1966-I0182,0,1,indian_exec,bilateral,CZECHOSLOVAKIA,President Radhakrishnan's Speech at Ceremonial Farewell to President Novotny
+V118,MEA-1962-28,1962,MEA-1962-I0038,0,1,indian_exec,multilateral,GENEVA DISARMAMENT CONFERENCE,Shri M. J. Desai's Statement
+V121,MEA-1985-34,1985,MEA-1985-I0072,0,1,indian_exec,domestic,HOME AND FOREIGN AFFAIRS,Prime Minister Rajiv Gandhi's Speech
+V138,MEA-1976-29,1976,MEA-1976-I0144,0,1,indian_exec,multilateral,CONFERENCE OF THE COMMITTEE ON DISARMAMENT,Shri Brajesh Mishra's Statement on Disarmament Decade
+V141,MEA-1964-28,1964,MEA-1964-I0088,0,1,indian_exec,multilateral,COMMONWEALTH EDUCATION CONFERENCE,Shri M. C. Chagla's Address to the Inaugural Session Addressing the inaugural session of the third
+V142,MEA-1962-54,1962,MEA-1962-I0077,0,1,other,unknown,September,Volume No VIII No 9
+V151,MEA-1988-146,1988,MEA-1988-I0393,0,1,indian_exec,bilateral,PRIME MINISTER'S VISIT ABROAD,Prime Y[inister's Address at Qinghua University
+V152,MEA-1996-34,1996,MEA-1996-I0200,0,1,joint,domestic,RUSSIA,"Joint Statement on the Visit of H.E. Mr. O. D. Davydov, Deputy Prime Minister and Minister of Foreign Economic Relations of the Russian Federation to India"
+V159,MEA-1971-22,1971,MEA-1971-I0204,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Indian Delegate Shri Banerjee's Address on Disarmament at U.N. First Committee
+V162,MEA-1967-36,1967,MEA-1967-I0069,0,1,indian_exec,domestic,PEOPLE'S REPUBLIC OF CHINA,Sardar Swaran Singh's Statement in Parliament on Chinese Explosion of Hydrogen Bomb
+V163,MEA-1986-106,1986,MEA-1986-I0220,0,1,foreign,bilateral,SOVIET UNION,Mr. Gorbachev's Address to Members of Parliament
+V167,MEA-1966-63,1966,MEA-1966-I0099,0,1,indian_exec,bilateral,UNITED STATES OF AMERICA,U.S. Loan for Indian Power Projects
+V171,MEA-1967-23,1967,MEA-1967-I0051,0,1,indian_exec,multilateral,DISARMAMENT CONFERENCE,Shri V. C. Trivedi's Statement in the Eighteen-Nation Committee on Disarmament
+V174,MEA-1975-47,1975,MEA-1975-I0180,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Statement by Shri Bipinpal Das on Indian Ocean
+V175,MEA-1994-1,1994,MEA-1994-I0000,0,1,other,bilateral,FRONT MATTER,
+V176,MEA-1970-2,1970,MEA-1970-I0026,0,1,joint,domestic,UNION OF SOVIET SOCIALIST REPUBLICS,Indo-Soviet Agreement on Scientific Projects
+V177,MEA-1992-2,1992,MEA-1992-I0006,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Indo-Pak Agreement on Prohibition of Attack Against NuclearInstallations and Facilities
+V180,MEA-1972-28,1972,MEA-1972-I0221,0,1,indian_exec,domestic,PARLIAMENT,Foreign Minister's Reply to Rajya Sabha Debate on International Situation
+V185,MEA-1978-54,1978,MEA-1978-I0211,0,1,indian_exec,domestic,HOME AND FOREIGN AFFAIRS,"Foreign Minister's Address at Seminar on ""India's Foreign Policy in a Changing World"""
+V199,MEA-1995-34,1995,MEA-1995-I0359,0,1,indian_exec,multilateral,INDIA,"Statement by External Affairs Minister at the MinisterialMeeting on Small States, CHOGM"
+V201,MEA-1999-2,1999,MEA-1999-I0008,1,1,joint,bilateral,PAKISTAN,India-Pakistan Agreement on Nuclear Installation
+V203,MEA-1962-43,1962,MEA-1962-I0062,0,1,indian_exec,multilateral,DISARMAMENT CONFERENCE,Shri V. K. Krishna Menon's Speech in Disarmament Committee
+V207,MEA-1992-27,1992,MEA-1992-I0128,0,1,indian_exec,domestic,UNITED STATES OF AMERICA,"Suo Moto Statement by Shri Edaurdo Faleiro, Minister of Statefor External Affairs in the Rajya Sabha Lok Sabha"
+V213,MEA-1992-3,1992,MEA-1992-I0014,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Senator Larry Pressler's Meeting with Indian Leaders
+V216,MEA-1991-22,1991,MEA-1991-I0179,1,1,indian_exec,domestic,NPT,Suo Moto Statement by the External Affairs Minister in LokSabha on Pakistan's interview to the Newsweek Magazine
+V218,MEA-1966-116,1966,MEA-1966-I0188,0,1,indian_exec,multilateral,INDIA IN THE UNITED NATIONS,Shri V. C. Trivedi's Statement in the Political Committee on General and Complete
+V221,MEA-1987-4,1987,MEA-1987-I0011,0,1,indian_exec,bilateral,MALAYSIA,Banquet in Honour of Malaysian Premier - Shri Rajiv Gandhi'sSpeech
+V222,MEA-1964-23,1964,MEA-1964-I0045,0,1,joint,bilateral,REPUBLIC OF IRAQ,Joint Communique
+V225,MEA-1963-46,1963,MEA-1963-I0155,0,1,indian_exec,bilateral,WORLD FEDERALISTS CONFERENCE,Prime Minister's Address
+V226,MEA-1998-69,1998,MEA-1998-I0182,0,1,indian_exec,domestic,INDIA,"Prime Minister's Statement in Parliament on ""Bilateral Talks with United States (15th December 1998)"
+V232,MEA-1975-4,1975,MEA-1975-I0020,0,1,joint,bilateral,TANZANIA,India-Tanzania Joint Communique
+V235,MEA-1966-124,1966,MEA-1966-I0189,0,1,indian_exec,multilateral,INDIA IN THE UNITED NATIONS,Shri V. C. Trivedi's Statement in Political Committee on Non-proliferation of Nuclear
+V238,MEA-1989-4,1989,MEA-1989-I0003,0,1,indian_exec,domestic,HOME AND FOREIGN AFFAIRS,The Making of an Earth Citizen - Prime Minister's InauguralAddress
+V242,MEA-1979-35,1979,MEA-1979-I0094,0,1,indian_exec,domestic,HOME AND FOREIGN AFFAIRS,Prime Minister's Speech in Prague
+V244,MEA-1993-20,1993,MEA-1993-I0289,0,1,indian_exec,domestic,UKRAINE,President's Banquet Speech in Kiev
+V250,MEA-1973-3,1973,MEA-1973-I0022,0,1,joint,bilateral,POLAND,Joint Declaration on Friendship and Cooperation between India and the Polish People's Republic
+V255,MEA-1994-30,1994,MEA-1994-I0275,1,1,indian_exec,multilateral,OFFICIAL SPOKESMAN'S STATEMENTS,Signing of the Agreement in Geneva on Nuclear Issue in the DPRK
+V256,MEA-1967-46,1967,MEA-1967-I0089,0,1,indian_exec,multilateral,DISARMAMENT CONFERENCE,Shri V. C. Trivedi's Statement in Eighteen Nation Committee on Disarmament
+V258,MEA-1973-27,1973,MEA-1973-I0196,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Shri P. K. Banerjee's Statement at UN Conference of Committee on Disarmament
+V259,MEA-1963-32,1963,MEA-1963-I0123,1,1,indian_exec,bilateral,NUCLEAR TESTS BAN TREATY,India's Decision to sign the Treaty
+V260,MEA-1998-3,1998,MEA-1998-I0007,1,1,indian_exec,domestic,INDIA,Maulana Abul Kalam Azad Memorial Lecture
+V261,MEA-1987-14,1987,MEA-1987-I0035,0,1,indian_exec,domestic,HOME AND FOREIGN AFFAIRS,President's Address to Parliament
+V270,MEA-1988-90,1988,MEA-1988-I0244,0,1,indian_exec,bilateral,PRIME MINISTER'S TOUR ABROAD,Prime Minister's Address at Assembly of Yugoslavia
+V275,MEA-1992-23,1992,MEA-1992-I0089,0,1,indian_exec,bilateral,ECONOMY AND DEVELOPMENT,Economic Dimensions of India's Foreign Policy
+V276,MEA-1975-34,1975,MEA-1975-I0144,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Dr. H. N. Sethna's Statement at International Atomic Energy Agency
+V279,MEA-1976-40,1976,MEA-1976-I0202,0,1,indian_exec,bilateral,TANZANIA,Prime Minister's Address to the University of Dar-es-Salaam
+V284,MEA-1968-19,1968,MEA-1968-I0041,0,1,indian_exec,domestic,DISARMAMENT,Prime Minister's Statement in Parliament on Nuclear Non-proliferation
+V287,MEA-1974-24,1974,MEA-1974-I0115,1,1,foreign,bilateral,PAKISTAN,Reply from Prime Minister of Pakistan
+V295,MEA-1966-74,1966,MEA-1966-I0121,0,1,joint,bilateral,YUGOSLAVIA,Joint Press Statement on Prime Minister's Visit
+V300,MEA-1965-100,1965,MEA-1965-I0207,0,1,joint,bilateral,NEPAL,Indo-Nepal Joint Communique
+V307,MEA-1991-20,1991,MEA-1991-I0178,1,1,indian_exec,domestic,NPT,Suo Moto Statement by the External Affairs Minister in LokSabha on Development in the Soviet Union
+V310,MEA-1991-7,1991,MEA-1991-I0125,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Pakistan
+V313,MEA-1978-66,1978,MEA-1978-I0241,0,1,indian_exec,multilateral,UNITED NATIONS,Foreign Minister's Speech in General Assembly
+V317,MEA-1998-32,1998,MEA-1998-I0093,0,1,indian_exec,bilateral,UNITED STATES OF AMERICA,Meeting on Indo-US relations
+V318,MEA-1966-104,1966,MEA-1966-I0174,0,1,other,unknown,November,Volume No XII No 11
+V323,MEA-1998-37,1998,MEA-1998-I0113,0,1,indian_exec,bilateral,INDIA,"Speech of Prime Minister Shri Atal Behari Vajpayee at Asia Society, New York"
+V326,MEA-1994-24,1994,MEA-1994-I0200,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Spokesman's Response to Queries on Missile Technology ControlRegime (MTCR)
+V327,MEA-1986-39,1986,MEA-1986-I0092,0,1,indian_exec,domestic,PRIME MINISTER'S TOUR ABROAD,Speech at the State Banquet in Lusaka
+V335,MEA-1992-9,1992,MEA-1992-I0031,0,1,indian_exec,multilateral,UNITED NATIONS,Statement by Prime Minister at Security Council Summit
+V336,MEA-1994-2,1994,MEA-1994-I0012,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Pakistan Queries on The Pakistan Foreign Minister's Statementabout possibility of nuclear war between India and Pakistan
+V337,MEA-1988-80,1988,MEA-1988-I0236,0,1,indian_exec,bilateral,PRESIDENT'S TOUR ABROAD,President's Banquet Speech in Moscow
+V338,MEA-1991-39,1991,MEA-1991-I0255,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Consultative Committee Meeting
+V342,MEA-1992-17,1992,MEA-1992-I0060,0,1,indian_exec,multilateral,OFFICIAL SPOKESMAN'S STATEMENTS,"MOS (EA)'s Address at ""Role of India & China in the Emerging World and UN"
+V345,MEA-1994-20,1994,MEA-1994-I0177,1,1,indian_exec,multilateral,GERMANY,"Visit of Mr. Gerhart Baum, German Member of Parliament, toIndia"
+V347,MEA-1993-16,1993,MEA-1993-I0190,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Belarussian
+V349,MEA-1976-22,1976,MEA-1976-I0123,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Shri Chavan's Speech on United Nations Charter
+V351,MEA-1993-29,1993,MEA-1993-I0404,0,1,indian_exec,domestic,THAILAND,The Thai Foreign Minister Calls on the Prime Minister
+V363,MEA-1985-3,1985,MEA-1985-I0002,0,1,foreign,domestic,ARGENTINA,Text of Argentina President's Speech
+V364,MEA-1998-45,1998,MEA-1998-I0119,0,1,indian_exec,multilateral,MULTILATERAL,Address by the Prime Minister of India at the XII NAM Summit at Durban
+V368,MEA-1998-46,1998,MEA-1998-I0120,1,1,joint,bilateral,ANNEXURE I,"Memorandum of Understanding between the Ministry of Environment and Forests of the Republic of India and the Federal Ministry for the Environment, Nature Conservation and Nuclear Safety of the Federal Republic of Germany"
+V371,MEA-1963-31,1963,MEA-1963-I0123,1,1,indian_exec,bilateral,NUCLEAR TESTS BAN TREATY,India's Decision to sign the Treaty
+V375,MEA-1987-85,1987,MEA-1987-I0250,0,1,indian_exec,bilateral,UNITED NATIONS AND INTERNATIONAL ORGANIZATIONS,Prime Minister's Remarks at the Inauguration of UNICEF Building
+V376,MEA-1982-16,1982,MEA-1982-I0077,0,1,joint,bilateral,MOZAMBIQUE,Indo-Mozambique Joint Communique
+V384,MEA-1977-20,1977,MEA-1977-I0118,0,1,other,unknown,September,Volume No XXIII No 9
+V388,MEA-1969-60,1969,MEA-1969-I0148,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Shri Azim Husain's Statement in Political Committee on Disarmament
+V394,MEA-1999-12,1999,MEA-1999-I0065,1,1,indian_exec,domestic,UNITED STATES OF AMERICA,Comment attributed to the U.S. State Department Spokesman
+V396,MEA-1974-14,1974,MEA-1974-I0102,0,1,joint,bilateral,SENEGAL,India-Senegal Joint Communique
+V402,MEA-1983-38,1983,MEA-1983-I0131,0,1,indian_exec,domestic,PRIME MINISTER'S TOUR ABROAD,Banquet in Honour of Shrimati Gandhi - Speech in Cyprus
+V403,MEA-1966-68,1966,MEA-1966-I0109,0,1,indian_exec,bilateral,UNION OF SOVIET SOCIALIST REPUBLICS,Prime Minister's Speech at Kremlin Banquet
+V404,MEA-1998-59,1998,MEA-1998-I0150,0,1,multilateral_text,bilateral,ANNEXURE I,"Resolution on ""Reducing Nuclear Danger"""
+V406,MEA-1998-16,1998,MEA-1998-I0060,0,1,indian_exec,multilateral,PAKISTAN,Security Council Reaction to the Nuclear Tests Carried out by Pakistan
+V410,MEA-1988-45,1988,MEA-1988-I0207,0,1,indian_exec,bilateral,PRIME MINISTER'S TOUR ABROAD,Prime Minister's Banquet Speech at Munich
+V411,MEA-1998-52,1998,MEA-1998-I0148,0,1,indian_exec,multilateral,UNITED NATIONS,"Statement by H.E. Mr. Sharad Pawar, Member of Parliament, Leader of the Opposition in the Lok Sabha at the General Debate of the First Committee at New York"
+V417,MEA-1981-9,1981,MEA-1981-I0038,0,1,indian_exec,multilateral,NON-ALIGNED MOVEMENT,Prime Minister Indira Gandhi's Keynote Address at Commemorative Session of 20th Anniversary of Non-aligned Countries
+V426,MEA-1995-32,1995,MEA-1995-I0341,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Visit of US Senator and Senator to India
+V427,MEA-1984-23,1984,MEA-1984-I0090,0,1,indian_exec,bilateral,ARGENTINA,President's Address to National Congress
+V431,MEA-1962-38,1962,MEA-1962-I0053,0,1,indian_exec,domestic,INTERNATIONAL AFFAIRS,Prime Minister's Statement in Parliament
+V435,MEA-1996-3,1996,MEA-1996-I0008,1,1,joint,domestic,CANADA,Joint Statement
+V440,MEA-1975-48,1975,MEA-1975-I0186,0,1,joint,bilateral,MONGOLIAN PEOPLE'S REPUBLIC,Indo-Mongolian Joint Communique
+V444,MEA-1996-14,1996,MEA-1996-I0083,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Transfer of US arms to Pakistan
+V448,MEA-1999-10,1999,MEA-1999-I0028,0,1,joint,bilateral,PAKISTAN,Memorandum of Understanding
+V453,MEA-1987-93,1987,MEA-1987-I0267,0,1,indian_exec,domestic,INTERNATIONAL ORGANISATIONS,Prime Minister's Message to Afro-Asian Peace Conference
+V468,MEA-1969-7,1969,MEA-1969-I0017,0,1,indian_exec,domestic,HOME AND FOREIGN AFFAIRS,President's Address to Parliament
+V479,MEA-1998-24,1998,MEA-1998-I0081,0,1,multilateral_text,multilateral,MULTILATERAL,"Joint Communique issued by the Foreign Minister of China, France, Russia, the UK and the USA in Geneva"
+V480,MEA-1983-31,1983,MEA-1983-I0107,0,1,indian_exec,domestic,DISARMAMENT,Shri Rasgotra's Address
+V481,MEA-1986-132,1986,MEA-1986-I0232,0,1,indian_exec,domestic,SOVIET UNION,Shri Tiwari's Statement in Parliament on Moscow Visit
+V493,MEA-1988-7,1988,MEA-1988-I0009,0,1,joint,multilateral,DISARMAMENT,The Stockholm Declaration The following is the text of the Stockholm Declaration which has
+V495,MEA-1964-20,1964,MEA-1964-I0038,1,1,joint,bilateral,CANADA,Indo-Canadian Loan Agreement Signed
+V506,MEA-1998-18,1998,MEA-1998-I0062,0,1,foreign,bilateral,UNITED STATES OF AMERICA,Statements of Senior US Officials
+V511,MEA-1999-5,1999,MEA-1999-I0020,0,1,indian_exec,domestic,INDIA,Suo Moto statement of the External Affairs Minister in Parliament on Prime Minister visit to Pakistan
+V512,MEA-1998-4,1998,MEA-1998-I0048,1,1,other,unknown,May,Volume No XLIV No 5
+V515,MEA-1985-25,1985,MEA-1985-I0047,0,1,indian_exec,multilateral,DISARMAMENT,One Day Seminar on Non-Alignment and Disarmament -- Key NoteAddress by Shri Romesh Bhandari
+V522,MEA-1984-25,1984,MEA-1984-I0097,0,1,unknown,bilateral,MEXICO,Press Statement
+V523,MEA-1978-24,1978,MEA-1978-I0108,0,1,indian_exec,multilateral,INDIA AND DISARMAMENT,Shri Vajpayee's Address at inauguration of Workshop on Disarmament
+V526,MEA-1971-14,1971,MEA-1971-I0169,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Statement. on World Security
+V527,MEA-1965-34,1965,MEA-1965-I0068,0,1,indian_exec,multilateral,INDIA IN THE UNITED NATIONS,Shri B. N. Chakravarty's Statement in the Disarmament Commission
+V532,MEA-1963-21,1963,MEA-1963-I0098,0,1,indian_exec,multilateral,INDIA IN THE UNITED NATIONS,President's Address to General Assembly
+V535,MEA-1966-91,1966,MEA-1966-I0151,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Shri V. C. Trivedi's Speech in the Political Committee on Non- proliferation of Nuclear Weapons
+V543,MEA-1975-51,1975,MEA-1975-I0204,0,1,joint,bilateral,CZECHOSLOVAKIA,Indo-Czechoslovak Joint Communique
+V546,MEA-1973-22,1973,MEA-1973-I0160,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Statement by Indian Representative in Security Council on Admission of both German States to U.N.
+V547,MEA-1998-38,1998,MEA-1998-I0113,0,1,indian_exec,bilateral,INDIA,"Speech of Prime Minister Shri Atal Behari Vajpayee at Asia Society, New York"
+W0001,MEA-1965-19,1965,MEA-1965-I0043,1,1,foreign,bilateral,CZECHOSLOVAKIA,Czechoslovak Prime Minister's Reply
+W0011,MEA-1984-42,1984,MEA-1984-I0129,0,1,indian_exec,domestic,VANUATU,Shrimati Gandhi's Speech at Dinner in Honour of Vanuatu Premier
+W0016,MEA-1988-53,1988,MEA-1988-I0211,0,1,indian_exec,multilateral,PRIME MINISTER'S TOUR ABROAD,Prime Minister's U.N. Address on Disarmament
+W0017,MEA-1969-56,1969,MEA-1969-I0148,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Shri Azim Husain's Statement in Political Committee on Disarmament
+W0022,MEA-1992-41,1992,MEA-1992-I0271,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Meeting between External Affairs Minister of Mauritius andMinister of State for External Affairs Mr. Eduardo Faleiro
+W0026,MEA-1995-17,1995,MEA-1995-I0239,0,1,other,unknown,August,Volume No XLI NO 8
+W0033,MEA-1998-36,1998,MEA-1998-I0111,0,1,indian_exec,multilateral,INDIA,Press queries on reference to J & K
+W0045,MEA-1988-114,1988,MEA-1988-I0288,0,1,indian_exec,bilateral,NON-ALIGNMENT,Statement by Shri P. V. Narasimha Rao
+W0047,MEA-1995-12,1995,MEA-1995-I0180,0,1,other,unknown,June,Volume No XLI NO 6
+W0049,MEA-1991-8,1991,MEA-1991-I0126,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Friendship Bridge in Bhutan
+W0052,MEA-1991-45,1991,MEA-1991-I0280,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,India-China Joint Communique
+W0056,MEA-1998-34,1998,MEA-1998-I0097,0,1,indian_exec,domestic,INDIA,Suo Moto statement by Prime Minister Shri Atal Bihari Vajpayee inLok Sabha/Rajya Sabha
+W0067,MEA-1980-30,1980,MEA-1980-I0262,0,1,joint,bilateral,UNION OF SOVIET SOCIALIST REPUBLICS,Joint Indo-Soviet Declaration
+W0069,MEA-1995-30,1995,MEA-1995-I0324,0,1,indian_exec,multilateral,ANNEXURE IV,"Statement by External Affairs Minister Shri Pranab Mukherjee atUN General Assembly Mr. President, It gives me great pleasure to congratulate you on your election"
+W0074,MEA-1994-26,1994,MEA-1994-I0223,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Pakistan Threatened to Bomb Bombay
+W0079,MEA-1996-23,1996,MEA-1996-I0128,0,1,indian_exec,multilateral,INDIA,Foreign Secretary's Opening Remarks on Current Status of CTBT Negotiations and India's Position
+W0083,MEA-1972-10,1972,MEA-1972-I0067,0,1,indian_exec,domestic,FOREIGN AFFAIRS DEBATE IN PARLIAMENT,"Reply by Shri Swaran Singh, Minister of External Affairs, to the Debate on"
+W0084,MEA-1999-6,1999,MEA-1999-I0020,0,1,indian_exec,domestic,INDIA,Suo Moto statement of the External Affairs Minister in Parliament on Prime Minister visit to Pakistan
+W0085,MEA-1992-20,1992,MEA-1992-I0074,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Indo-Brazilian Talks
+W0087,MEA-1992-44,1992,MEA-1992-I0378,0,1,indian_exec,domestic,UNITED STATES OF AMERICA,Visit of Congressional Delegation to India
+W0088,MEA-1996-4,1996,MEA-1996-I0011,1,1,joint,domestic,INDIA,Agreement signed between India and Pakistan on the Prohibition of attack against Nuclear Installations and
+W0089,MEA-1982-12,1982,MEA-1982-I0064,0,1,indian_exec,bilateral,UNITED KINGDOM,Science for Social Change: Prime Minister Indira Gandhi's Lecture at Science Policy Foundation
+W0098,MEA-1986-36,1986,MEA-1986-I0075,0,1,indian_exec,domestic,SWITZERLAND,B. R. Bhagat Hosts Dinner to Swiss Minister
+W0101,MEA-1978-39,1978,MEA-1978-I0169,0,1,indian_exec,multilateral,INDIA AND NON-ALIGNMENT,Shri Samarendra Kundu's Speech at Non-Aligned Coordination Meeting
+W0104,MEA-1995-26,1995,MEA-1995-I0300,0,1,indian_exec,domestic,JAPAN,"Visit of External Affairs Minister Pranab Mukherjee, Mrs.Mukherjee, Ambassador Kuldip Sahdev and the Official"
+W0107,MEA-1993-30,1993,MEA-1993-I0415,0,1,joint,domestic,"INTERNATIONAL ORGANISATIONS, I CONFERENCES I SUMMITS",Joint Statement on Political Dialogue between the European Union and The Republic of India
+W0109,MEA-1982-6,1982,MEA-1982-I0042,0,1,indian_exec,bilateral,THIRD WORLD FOUNDATION,Prime Minister Indira Gandhi's Statement at Presentation ofThird World Prize to President Nyerere
+W0110,MEA-1998-53,1998,MEA-1998-I0148,0,1,indian_exec,multilateral,UNITED NATIONS,"Statement by H.E. Mr. Sharad Pawar, Member of Parliament, Leader of the Opposition in the Lok Sabha at the General Debate of the First Committee at New York"
+W0113,MEA-1992-1,1992,MEA-1992-I0000,0,1,other,bilateral,FRONT MATTER,
+W0119,MEA-1992-33,1992,MEA-1992-I0196,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,U.S. Decision Against ISRO Regretted
+W0121,MEA-1999-3,1999,MEA-1999-I0009,1,1,indian_exec,bilateral,NEPAL,Pakistan National Assembly Resolution
+W0136,MEA-1998-20,1998,MEA-1998-I0074,0,1,indian_exec,bilateral,IRAN,Visit of Foreign Minister of the Islamic Republic of Iran
+W0138,MEA-1963-27,1963,MEA-1963-I0105,0,1,indian_exec,bilateral,UNITED KINGDOM,President's Message of Greetings to British People
+W0151,MEA-1973-38,1973,MEA-1973-I0286,0,1,foreign,bilateral,UNION OF SOVIET SOCIALIST REPUBLICS,Mr. Leonid Brezhnev's Speech at Civic Reception
+W0153,MEA-1991-44,1991,MEA-1991-I0279,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Talks between Indian and Chinese Foreign Ministers
+W0154,MEA-1998-19,1998,MEA-1998-I0070,1,1,indian_exec,bilateral,CHINA,Chinese Ship Carrying Material for A. Q. Khan Research Laboratories
+W0157,MEA-1963-3,1963,MEA-1963-I0018,0,1,indian_exec,domestic,HOME & FOREIGN AFFAIRS,President's Republic Day Message to Indian Nationals Abroad
+W0169,MEA-1994-29,1994,MEA-1994-I0260,0,1,indian_exec,domestic,INDIA,Press Statement
+W0172,MEA-1998-17,1998,MEA-1998-I0060,1,1,indian_exec,multilateral,PAKISTAN,Security Council Reaction to the Nuclear Tests Carried out by Pakistan
+W0181,MEA-1998-33,1998,MEA-1998-I0097,0,1,indian_exec,domestic,INDIA,Suo Moto statement by Prime Minister Shri Atal Bihari Vajpayee inLok Sabha/Rajya Sabha
+W0182,MEA-1996-18,1996,MEA-1996-I0111,1,1,other,unknown,May,Volume No XLII No 5
+W0184,MEA-1974-42,1974,MEA-1974-I0147,0,1,indian_exec,multilateral,INTERNATIONAL ATOMIC ENERGY AGENCY,Dr. Sethna's Address at General Conference of International Atomic Energy Agency
+W0200,MEA-1965-42,1965,MEA-1965-I0083,0,1,joint,bilateral,UNION OF SOVIET SOCIALIST REPUBLICS,Joint Communique
+W0215,MEA-1974-22,1974,MEA-1974-I0113,1,1,indian_exec,bilateral,PAKISTAN,Statement by Sardar Swaran Singh
+W0218,MEA-1968-117,1968,MEA-1968-I0186,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Shri K. R. Ganesh's Statement on Granting of Independence to Colonial Countries
+W0221,MEA-1981-32,1981,MEA-1981-I0153,0,1,joint,domestic,BOTSWANA,India-Botswana Joint Communique
+W0224,MEA-1976-9,1976,MEA-1976-I0032,1,1,indian_exec,bilateral,FRANCE,Rs. 69.36 Crores French Credit for India
+W0238,MEA-1986-111,1986,MEA-1986-I0220,0,1,foreign,bilateral,SOVIET UNION,Mr. Gorbachev's Address to Members of Parliament
+W0242,MEA-1999-11,1999,MEA-1999-I0056,1,1,indian_exec,bilateral,CHINA,Indo-China Joint Working Group meeting
+W0243,MEA-1999-13,1999,MEA-1999-I0110,1,1,other,unknown,August,Volume No XLV No 8
+W0244,MEA-1992-42,1992,MEA-1992-I0310,0,1,joint,multilateral,VIETNAM,Indo-Vietnam Joint Statement
+W0248,MEA-1966-130,1966,MEA-1966-I0197,1,1,other,unknown,December,Volume No XII No 12
+W0253,MEA-1991-21,1991,MEA-1991-I0178,1,1,indian_exec,domestic,NPT,Suo Moto Statement by the External Affairs Minister in LokSabha on Development in the Soviet Union
+W0256,MEA-1988-147,1988,MEA-1988-I0393,0,1,indian_exec,bilateral,PRIME MINISTER'S VISIT ABROAD,Prime Y[inister's Address at Qinghua University
+W0259,MEA-1991-24,1991,MEA-1991-I0182,1,1,indian_exec,multilateral,NPT,"External Affairs Minister's Speech at the Inauguration of theRound TableConference on ""The Role and Relevance"
+W0262,MEA-1992-30,1992,MEA-1992-I0146,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Parliamentarians for Global Action
+W0269,MEA-1992-15,1992,MEA-1992-I0059,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Consultative Committee of Parliament attached with Ministry of External Affairs
+W0270,MEA-1989-13,1989,MEA-1989-I0037,0,1,unknown,multilateral,INTERNATIONAL ORGANISATIONS,Disarmament Conference at Geneva
+W0275,MEA-1995-2,1995,MEA-1995-I0012,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Spokesman's Statement on Defence Secretary Perry's visit
+W0276,MEA-1992-11,1992,MEA-1992-I0040,0,1,indian_exec,multilateral,FOOD AND AGRICULTURE ORGANISATION,Conference for Asia and Pacific - Prime Minister's Inaugural Address
+W0303,MEA-1976-20,1976,MEA-1976-I0109,0,1,foreign,bilateral,ROMANIA,Romanian Prime Minister's Reply
+W0316,MEA-1991-32,1991,MEA-1991-I0202,0,1,indian_exec,multilateral,PRIME MINISTER'S SPEECHES,37th Commonwealth Parliamentary Conference
+W0317,MEA-1998-60,1998,MEA-1998-I0150,1,1,multilateral_text,bilateral,ANNEXURE I,"Resolution on ""Reducing Nuclear Danger"""
+W0323,MEA-1998-31,1998,MEA-1998-I0092,1,1,indian_exec,bilateral,UNITED STATES OF AMERICA,"Indo-US talks on security, disarmament and non-proliferation"
+W0324,MEA-1991-31,1991,MEA-1991-I0200,1,1,indian_exec,multilateral,OFFICIAL SPOKESMAN'S STATEMENTS,President Bush's Announcement of Measures on NucleahDisarmament
+W0328,MEA-1986-18,1986,MEA-1986-I0046,0,1,indian_exec,domestic,PAKISTAN,Reported Anchorage of US Warships off Karachi Harbour - Shri B.R. Bhagat's Statement in Lok Sabha
+W0329,MEA-1964-43,1964,MEA-1964-I0116,0,1,joint,bilateral,UNION OF SOVIET SOCIALIST REPUBLICS,Joint Communique
+W0336,MEA-1982-8,1982,MEA-1982-I0052,0,1,foreign,bilateral,GREECE,Text of President Karamanlis's Speech
+W0339,MEA-1994-13,1994,MEA-1994-I0089,0,1,indian_exec,domestic,JAPAN,Statement made by Vice President of India on Nuclear Policy
+W0340,MEA-1969-24,1969,MEA-1969-I0043,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Shri Azim Hussain's Statement on Disarmament
+W0352,MEA-1971-8,1971,MEA-1971-I0155,0,1,other,unknown,October,Volume No XVII No 10
+W0357,MEA-1991-34,1991,MEA-1991-I0209,0,1,other,unknown,October,Volume No XXXVII NO 10
+W0358,MEA-1991-14,1991,MEA-1991-I0157,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Pakistan's Nuclear Programme
+W0364,MEA-1977-11,1977,MEA-1977-I0067,0,1,indian_exec,domestic,HOME AND FOREIGN AFFAIRS,Shri Vajpayee's Speech in Lok Sabha
+W0365,MEA-1996-26,1996,MEA-1996-I0129,0,1,indian_exec,multilateral,INDIA,Statement in C.D. Plenary on CTBT
+W0371,MEA-1987-94,1987,MEA-1987-I0283,0,1,indian_exec,domestic,PRIME MINISTER'S STATEMENT ON HIS FOREIGN VISITS,Prime Minister's Statement in Parliament
+W0374,MEA-1975-45,1975,MEA-1975-I0180,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Statement by Shri Bipinpal Das on Indian Ocean
+W0376,MEA-1998-35,1998,MEA-1998-I0106,0,1,other,unknown,September,Volume No XLIV No 9
+W0377,MEA-1994-8,1994,MEA-1994-I0041,1,1,indian_exec,multilateral,INTERNATIONAL ORGANISATIONS,"Summary of the Finance Minister's Press Conference onFeb 03, 1994at Geneva"
+W0379,MEA-1969-8,1969,MEA-1969-I0018,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Shri Dinesh Singh's Statement in Trade and Development Board
+W0380,MEA-1985-65,1985,MEA-1985-I0170,0,1,indian_exec,domestic,HOME AND FOREIGN AFFAIRS,Prime Minister's Address from the Red Fort on Independence Day
+W0386,MEA-1996-21,1996,MEA-1996-I0123,1,1,other,unknown,June,Volume No XLII No 6
+W0392,MEA-1962-12,1962,MEA-1962-I0022,0,1,indian_exec,multilateral,GENEVA DISARMAMENT CONFERENCE,Shri Krishna Menon's Statement
+W0393,MEA-1992-4,1992,MEA-1992-I0014,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Senator Larry Pressler's Meeting with Indian Leaders
+W0400,MEA-1996-10,1996,MEA-1996-I0073,0,1,indian_exec,multilateral,GENEVA,"Statement by Shri Salman Haidar, Foreign Secretary, in the Plenary Meeting of the Conference on Disarmament Geneva"
+W0408,MEA-1988-99,1988,MEA-1988-I0249,0,1,indian_exec,bilateral,PRIME MINISTER'S TOUR ABROAD,Prime Minister's Banquet Speech at Ankara
+W0412,MEA-1970-16,1970,MEA-1970-I0086,0,1,joint,bilateral,MAURITIUS,Joint Communique
+W0414,MEA-1965-86,1965,MEA-1965-I0167,0,1,indian_exec,multilateral,INDIA IN THE UNITED NATIONS,Shri V. C. Trivedi's Statement in the Political Committee on Non-proliferation
+W0416,MEA-1988-111,1988,MEA-1988-I0285,0,1,unknown,multilateral,INTERNATIONAL ORGANISATIONS,Nuclear Plants
+W0417,MEA-1989-37,1989,MEA-1989-I0212,0,1,indian_exec,domestic,HOME AND FOREIGN AFFAIRS,21st International Population Conference - Prime Minister'sInaugural Address
+W0424,MEA-1966-49,1966,MEA-1966-I0072,0,1,indian_exec,multilateral,DISARMAMENT CONFERENCE,Shri V. C. Trivedi's Statement on Non-proliferation of Nuclear Weapons
+W0437,MEA-1996-32,1996,MEA-1996-I0173,0,1,indian_exec,domestic,UNITED KINGDOM,"Visit of British Foreign Secretary, H.E. Mr. Malcolm Rifkind to India"
+W0446,MEA-1985-2,1985,MEA-1985-I0001,0,1,indian_exec,domestic,ARGENTINA,Giani Zail Singh Hosts Banquet in Honour of President of Argentina
+W0461,MEA-1991-18,1991,MEA-1991-I0176,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,"Extension of the Indo-Soviet Treaty of Peace, Friendship andCooperation"
+W0463,MEA-1966-82,1966,MEA-1966-I0133,0,1,multilateral_text,multilateral,COMMONWEALTH PRIME MINISTERS CONFERENCE,Final Communique
+W0466,MEA-1997-3,1997,MEA-1997-I0107,1,1,indian_exec,domestic,INDIA,Test Firing of a Medium Range Missile by Pakistan
+W0467,MEA-1995-39,1995,MEA-1995-I0393,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Pakistan Foreign Office Statement on a Nuclear Test
+W0470,MEA-1962-55,1962,MEA-1962-I0078,0,1,multilateral_text,multilateral,COMMONWEALTH PRIME MINISTERS' CONFERENCE,Final Communique
+W0471,MEA-1996-1,1996,MEA-1996-I0000,0,1,other,bilateral,FRONT MATTER,
+W0479,MEA-1966-3,1966,MEA-1966-I0017,0,1,indian_exec,multilateral,DISARMAMENT CONFERENCE,Shri V. C. Trivedi's Speech in General Debate of Eighteen-Nation Disarmament Committee
+W0482,MEA-1986-130,1986,MEA-1986-I0230,0,1,joint,bilateral,SOVIET UNION,Indo-Soviet Joint Statement
+W0486,MEA-1964-47,1964,MEA-1964-I0122,0,1,indian_exec,bilateral,CAIRO CONFERENCE OF NON-ALIGNED NATIONS,Prime Minister's Speech at the Closing Session
+W0488,MEA-1986-97,1986,MEA-1986-I0216,0,1,indian_exec,bilateral,SOVIET UNION,Prime Minister's Airport Welcome to Mr. Gorbachev
+W0489,MEA-1995-33,1995,MEA-1995-I0345,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Canadian Prime Minister's visit to India in January 1996
+W0492,MEA-1992-10,1992,MEA-1992-I0031,0,1,indian_exec,multilateral,UNITED NATIONS,Statement by Prime Minister at Security Council Summit
+W0497,MEA-1968-8,1968,MEA-1968-I0029,0,1,indian_exec,multilateral,DISARMAMENT CONFERENCE,Shri Azim Husain's Statement in Eighteen-Nation Committee on Disarmament
+W0501,MEA-1981-30,1981,MEA-1981-I0144,0,1,joint,multilateral,U.N. COUNCIL FOR NAMIBIA,Indo-UN Council for Namibia Joint Communique
+W0502,MEA-1987-8,1987,MEA-1987-I0031,0,1,indian_exec,domestic,DISARMAMENT,Indira Gandhi Prize for Parliamentarians Global Action
+W0505,MEA-1992-14,1992,MEA-1992-I0059,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Consultative Committee of Parliament attached with Ministry of External Affairs
+W0507,MEA-1993-2,1993,MEA-1993-I0010,1,1,multilateral_text,domestic,MISCELIANEOUS,START-II Treaty
+W0509,MEA-1968-43,1968,MEA-1968-I0074,0,1,indian_exec,multilateral,INDIA IN THE UNITED NATIONS,Shri Azim Husain's Statement in Political Committee on Non-proliferation
+W0511,MEA-1975-3,1975,MEA-1975-I0012,0,1,joint,bilateral,MAURITIUS,Indo-Mauritian Joint Communique
+W0512,MEA-1976-47,1976,MEA-1976-I0233,0,1,joint,bilateral,HUNGARY,Indo-Hungarian Joint Communique
+W0515,MEA-1982-40,1982,MEA-1982-I0110,0,1,indian_exec,multilateral,INDIA IN UNITED NATIONS ORGANISATION,India's Statement to Ad Hoe Committee of Special Session on Disarmament
+W0521,MEA-1970-23,1970,MEA-1970-I0134,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Sardar Swaran Singh's Statement in the General Assembly
+W0534,MEA-1962-46,1962,MEA-1962-I0062,0,1,indian_exec,multilateral,DISARMAMENT CONFERENCE,Shri V. K. Krishna Menon's Speech in Disarmament Committee
+W0535,MEA-1991-41,1991,MEA-1991-I0256,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Visit of US Under Secretary of State for International Security
+W0543,MEA-1995-38,1995,MEA-1995-I0392,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Canada
+W0548,MEA-1995-37,1995,MEA-1995-I0391,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,United States of America
+W0551,MEA-1967-52,1967,MEA-1967-I0100,0,1,indian_exec,multilateral,DISARMAMENT CONFERENCE,Shri V. C. Trivedi's Statement on Non-proliferation of Nuclear Weapons.
+W0561,MEA-1993-6,1993,MEA-1993-I0049,0,1,other,unknown,February,Volume No XXXIX NO 2
+W0563,MEA-1974-9,1974,MEA-1974-I0089,1,1,other,unknown,May,Volume No XX No 5
+W0567,MEA-1995-36,1995,MEA-1995-I0382,0,1,indian_exec,domestic,INDIA,First World Mining Environment Congress inaugurated
+W0571,MEA-1993-3,1993,MEA-1993-I0017,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Exchange of Lists of Nuclear Installations in India andPakistan
+W0573,MEA-1983-26,1983,MEA-1983-I0106,0,1,indian_exec,multilateral,DISARMAMENT,Shri Narasimha Rao Inaugurates Regional Conference of World Disarmament
+W0574,MEA-1995-11,1995,MEA-1995-I0158,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,India
+W0578,MEA-1978-22,1978,MEA-1978-I0108,0,1,indian_exec,multilateral,INDIA AND DISARMAMENT,Shri Vajpayee's Address at inauguration of Workshop on Disarmament
+W0579,MEA-1979-51,1979,MEA-1979-I0133,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Shri Barua's Address at the United Nations General Assembly
+W0581,MEA-1999-14,1999,MEA-1999-I0115,1,1,indian_exec,domestic,INDIA,Nuclear Doctrine
+W0584,MEA-1989-3,1989,MEA-1989-I0003,0,1,indian_exec,domestic,HOME AND FOREIGN AFFAIRS,The Making of an Earth Citizen - Prime Minister's InauguralAddress
+W0586,MEA-1967-78,1967,MEA-1967-I0137,0,1,indian_exec,domestic,INTERNATIONAL AFFAIRS,Prime Minister's Statement in Parliament on her Visit Abroad
+W0587,MEA-1998-27,1998,MEA-1998-I0083,0,1,indian_exec,bilateral,MULTILATERAL,Forthcoming Meeting of Foreign Ministers of G-8 and other Countries
+W0595,MEA-1963-7,1963,MEA-1963-I0032,0,1,indian_exec,multilateral,UNITED STATES OF AMERICA,India-U.S. Cooperation under U. N. Sponsorship on Outer Space Experiments
+W0596,MEA-1971-13,1971,MEA-1971-I0169,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Statement. on World Security
+W0602,MEA-1975-12,1975,MEA-1975-I0036,0,1,indian_exec,domestic,HOME AND FOREIGN AFFAIRS,Prime Minister's Reply to Debate in Rajya Sabha on President's Address
+W0604,MEA-1985-47,1985,MEA-1985-I0104,0,1,joint,bilateral,SOVIET UNION,Indo-Soviet Joint Statement
+W0610,MEA-1998-71,1998,MEA-1998-I0182,0,1,indian_exec,domestic,INDIA,"Prime Minister's Statement in Parliament on ""Bilateral Talks with United States (15th December 1998)"
+W0613,MEA-1991-23,1991,MEA-1991-I0181,1,1,indian_exec,bilateral,NPT,Bangladesh
+W0614,MEA-1991-43,1991,MEA-1991-I0277,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Visit of the Chinese Prime Minister
+W0616,MEA-1992-35,1992,MEA-1992-I0201,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Visit of Iranian Foreign Minister
+W0617,MEA-1996-11,1996,MEA-1996-I0073,0,1,indian_exec,multilateral,GENEVA,"Statement by Shri Salman Haidar, Foreign Secretary, in the Plenary Meeting of the Conference on Disarmament Geneva"
+W0624,MEA-1969-19,1969,MEA-1969-I0043,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Shri Azim Hussain's Statement on Disarmament
+W0626,MEA-1969-16,1969,MEA-1969-I0043,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Shri Azim Hussain's Statement on Disarmament
+W0633,MEA-1981-15,1981,MEA-1981-I0059,0,1,indian_exec,multilateral,UNITED NATIONS ORGANISATION,Permanent Representative of India Shri Brijesh Misra's Speechat U.N. General Assembly on the Question of Namibia
+W0636,MEA-1978-26,1978,MEA-1978-I0119,0,1,joint,bilateral,MALAYSIA,Joint Communique
+W0637,MEA-1995-18,1995,MEA-1995-I0248,0,1,indian_exec,bilateral,MALAYSIA,Prime Minister Rao Calls for a World Order free from Politicalpower play
+W0646,MEA-1966-110,1966,MEA-1966-I0181,0,1,indian_exec,bilateral,CZECHOSLOVAKIA,Reply by President Radhakrishnan
+W0649,MEA-1982-52,1982,MEA-1982-I0132,0,1,indian_exec,bilateral,MONGOLIAN PEOPLE'S REPUBLIC,Prime Minister Indira Gandhi's Speech at Banquet in Her Honourby President of Mozambique
+W0653,MEA-1979-1,1979,MEA-1979-I0000,1,1,other,bilateral,FRONT MATTER,
+W0654,MEA-1993-25,1993,MEA-1993-I0377,0,1,indian_exec,bilateral,PRIME MINISTER'S SPEECHES / ADDRESSES / MESSAGES,Prime Minister's Speech at the Banquet for the Prime Ministerof the Netherlands
+W0658,MEA-1996-16,1996,MEA-1996-I0100,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Building of Nuclear Bomb by Pakistan
+W0662,MEA-1996-15,1996,MEA-1996-I0093,0,1,other,unknown,April,Volume No XLII No 4
+W0665,MEA-1985-128,1985,MEA-1985-I0265,0,1,indian_exec,domestic,ETHIOPIA,Giani Zail Singh Hosts Banquet in Honour of Ethiopian Chairman- Text of President's Speech
+W0679,MEA-1964-17,1964,MEA-1964-I0024,0,1,indian_exec,multilateral,GENEVA CONFERENCE ON DISARMAMENT,Shri V. C. Trivedi's Statements on Disarmament
+W0686,MEA-1993-26,1993,MEA-1993-I0394,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Talks between the Indian Foreign Secretary and the Thai Permanent Secretary
+W0688,MEA-1962-58,1962,MEA-1962-I0093,1,1,joint,bilateral,UNITED ARAB REPUBLIC,Agreement for Indo-U.A.R. Co-operation in Atomic Energy
+W0692,MEA-1973-30,1973,MEA-1973-I0219,0,1,indian_exec,multilateral,NON-ALIGNED CONFERENCES,Prime Minister Shrimati Indira Gandhi's Address to Non-Aligned Summit Conference
+W0694,MEA-1998-67,1998,MEA-1998-I0182,0,1,indian_exec,domestic,INDIA,"Prime Minister's Statement in Parliament on ""Bilateral Talks with United States (15th December 1998)"
+W0697,MEA-1993-17,1993,MEA-1993-I0249,0,1,other,unknown,July,Volume No XXXIX NO 7
+W0699,MEA-1986-96,1986,MEA-1986-I0214,0,1,indian_exec,domestic,SAARC,Shri Tiwari's Statement in Parliament on Bilateral Discussionsat SAARC Summit
+W0707,MEA-1975-35,1975,MEA-1975-I0144,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Dr. H. N. Sethna's Statement at International Atomic Energy Agency
+W0708,MEA-1991-25,1991,MEA-1991-I0182,1,1,indian_exec,multilateral,NPT,"External Affairs Minister's Speech at the Inauguration of theRound TableConference on ""The Role and Relevance"
+W0715,MEA-1998-47,1998,MEA-1998-I0120,1,1,joint,bilateral,ANNEXURE I,"Memorandum of Understanding between the Ministry of Environment and Forests of the Republic of India and the Federal Ministry for the Environment, Nature Conservation and Nuclear Safety of the Federal Republic of Germany"
+W0717,MEA-1976-26,1976,MEA-1976-I0141,0,1,indian_exec,bilateral,AFGHANISTAN,Prime Minister Shrimati Indira Gandhi's Banquet Speech in Kabul
+W0724,MEA-1998-50,1998,MEA-1998-I0139,1,1,indian_exec,domestic,MOROCCO,India's Concern in the Conduct of Nuclear Tests and the Nuclear Policy
+W0729,MEA-1983-53,1983,MEA-1983-I0176,0,1,indian_exec,domestic,BULGARIA,Banquet in Honour of President of Bulgaria - Shri Zail Singh's Speech
+W0731,MEA-1979-17,1979,MEA-1979-I0048,0,1,joint,bilateral,UNION OF SOVIET SOCIALIST REPUBLICS,Indo-Soviet Joint Communique
+W0737,MEA-1973-46,1973,MEA-1973-I0313,0,1,joint,bilateral,CZECHOSLOVAKIA,Joint Indo-Czechoslovak Declaration
+W0742,MEA-1978-6,1978,MEA-1978-I0040,0,1,foreign,bilateral,UNITED STATES OF AMERICA,President Carter's Speech
+W0743,MEA-1964-70,1964,MEA-1964-I0151,0,1,indian_exec,unknown,Important developments have taken place during the period since we met here last year. For,"India, if has been a sad year. The passing away"
+W0750,MEA-1998-28,1998,MEA-1998-I0084,0,1,indian_exec,bilateral,MULTILATERAL,Meeting of Foreign Ministers of G-8 Countries in London
+W0753,MEA-1963-47,1963,MEA-1963-I0155,0,1,indian_exec,bilateral,WORLD FEDERALISTS CONFERENCE,Prime Minister's Address
+W0757,MEA-1963-54,1963,MEA-1963-I0162,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,"Shrimati Vijaya Lakshmi Pandit's Statement in the General Debate of the General Assembly Shrimati Vijaya Lakshmi Pandit, Leader of the Indian Delegation to the United Nations, made"
+W0760,MEA-1979-55,1979,MEA-1979-I0164,0,1,indian_exec,multilateral,HOME AND FOREIGN AFFAIRS,Prime Minister's Address at IAEA General Conference
+W0763,MEA-1984-58,1984,MEA-1984-I0188,0,1,indian_exec,multilateral,UNITED NATIONS,Statement by the Minister of State for External Affairs at theU.N. General Assembly
+W0769,MEA-1995-22,1995,MEA-1995-I0262,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Agency Reports on Nuclear issues between India and Pakistan
+W0770,MEA-1987-57,1987,MEA-1987-I0111,0,1,indian_exec,domestic,HOME AND FOREIGN AFFAIRS,Debate on Demands for Grants: Reply by Shri Tiwari
+W0776,MEA-1975-49,1975,MEA-1975-I0195,0,1,other,unknown,December,Volume No XXI No 12
+W0777,MEA-1991-17,1991,MEA-1991-I0175,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Prime Minister's Message to President Gorbachev
+W0778,MEA-1992-13,1992,MEA-1992-I0059,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Consultative Committee of Parliament attached with Ministry of External Affairs
+W0782,MEA-1966-38,1966,MEA-1966-I0071,0,1,indian_exec,multilateral,DISARMAMENT CONFERENCE,Shri V. C. Trivedi's Statement on General and Complete Disarmament
+W0786,MEA-1991-13,1991,MEA-1991-I0153,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Indo-Pak Talks
+W0789,MEA-1962-72,1962,MEA-1962-I0108,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Shri Arthur Lail's Statement on Suspension A Nuclear Tests
+W0790,MEA-1989-9,1989,MEA-1989-I0029,0,1,joint,multilateral,VIETNAM,Joint Statement
+W0797,MEA-1966-129,1966,MEA-1966-I0196,0,1,indian_exec,domestic,TRIPARTITE MEETING,Prime Minister's Statement in the Lok Sabha
+W0800,MEA-1972-29,1972,MEA-1972-I0226,0,1,indian_exec,bilateral,PEOPLE'S REPUBLIC OF BANGLADESH,President Giri's Speech at Banquet in Honour of Bangla Desh President
+W0805,MEA-1996-35,1996,MEA-1996-I0223,0,1,indian_exec,multilateral,PAKISTAN,51st Session of the UNGA
+W0814,MEA-1994-4,1994,MEA-1994-I0015,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Second round of bilateral talks on nuclear and disarmamentissues between India and Japan
+W0817,MEA-1964-68,1964,MEA-1964-I0151,0,1,indian_exec,unknown,Important developments have taken place during the period since we met here last year. For,"India, if has been a sad year. The passing away"
+W0819,MEA-1967-59,1967,MEA-1967-I0100,0,1,indian_exec,multilateral,DISARMAMENT CONFERENCE,Shri V. C. Trivedi's Statement on Non-proliferation of Nuclear Weapons.
+W0824,MEA-1993-18,1993,MEA-1993-I0259,0,1,indian_exec,domestic,KAZAKHSTAN,"Visit of Mr. G. A. Abilsyitov, Deputy Prime Minister of Kazakhstan"
+W0830,MEA-1998-10,1998,MEA-1998-I0053,1,1,indian_exec,multilateral,INDIA,Underground Nuclear Tests
+W0833,MEA-1996-12,1996,MEA-1996-I0073,0,1,indian_exec,multilateral,GENEVA,"Statement by Shri Salman Haidar, Foreign Secretary, in the Plenary Meeting of the Conference on Disarmament Geneva"
+W0835,MEA-1991-36,1991,MEA-1991-I0223,1,1,indian_exec,multilateral,OFFICIAL SPOKESMAN'S STATEMENTS,Measures of Nuclear Disarmament Announced by the Soviet Union
+W0842,MEA-1996-6,1996,MEA-1996-I0021,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Report on Nuclear Test Ban Treaty
+W0848,MEA-1962-61,1962,MEA-1962-I0106,0,1,indian_exec,domestic,INDIA AND THE UNITED NATIONS,President's U. N. Day Broadcast
+W0857,MEA-1995-28,1995,MEA-1995-I0310,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,"The Amendment passed in the US Senate on September 21, 1995permitting the Transfer of Military equipment to Pakistan"
+W0861,MEA-1986-60,1986,MEA-1986-I0153,0,1,indian_exec,domestic,PRIME MINISTER'S TOUR ABROAD,Speech at Civic Reception in Mexico
+W0870,MEA-1987-26,1987,MEA-1987-I0063,0,1,indian_exec,domestic,ROMANIA,Text of Mr Nicolae Ceausescu's Speech
+W0876,MEA-1991-27,1991,MEA-1991-I0184,0,1,indian_exec,domestic,PRESEDENT'S SPEECHES,President's Independence Day Eve Broadcast to the Nation
+W0882,MEA-1992-24,1992,MEA-1992-I0109,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Indo-EC Talks on Trade
+W0891,MEA-1966-83,1966,MEA-1966-I0139,0,1,indian_exec,multilateral,INTERNATIONAL ROUND TABLE ON NEHRU,President's Inaugural Address
+W0906,MEA-1977-21,1977,MEA-1977-I0121,0,1,joint,bilateral,AFGHANISTAN,Indo-Afghan Joint Communique
+W0910,MEA-1994-18,1994,MEA-1994-I0154,0,1,indian_exec,domestic,GERMANY,Meeting of Foreign Minister of Germany with Indian ForeignMinister
+W0913,MEA-1962-51,1962,MEA-1962-I0062,0,1,indian_exec,multilateral,DISARMAMENT CONFERENCE,Shri V. K. Krishna Menon's Speech in Disarmament Committee
+W0917,MEA-1967-71,1967,MEA-1967-I0116,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Shri G. Parthasarathi's Statement on Nuclear-Free Zone in Latin America
+W0919,MEA-1995-21,1995,MEA-1995-I0261,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Third Round of Indo-Japan talks in New Delhi between the twocountries
+W0928,MEA-1986-79,1986,MEA-1986-I0172,0,1,indian_exec,multilateral,UNITED NATIONS,Statement by Shri P. Shiv Shanker at U.N. General Assembly
+W0937,MEA-1963-67,1963,MEA-1963-I0193,1,1,other,unknown,December,Volume No IX No 12
+W0938,MEA-1998-44,1998,MEA-1998-I0119,0,1,indian_exec,multilateral,MULTILATERAL,Address by the Prime Minister of India at the XII NAM Summit at Durban
+W0941,MEA-1998-9,1998,MEA-1998-I0053,0,1,indian_exec,multilateral,INDIA,Underground Nuclear Tests
+W0944,MEA-1968-90,1968,MEA-1968-I0138,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Shri B. R. Bhagat's Statements in the General Assembly
+W0947,MEA-1962-16,1962,MEA-1962-I0022,0,1,indian_exec,multilateral,GENEVA DISARMAMENT CONFERENCE,Shri Krishna Menon's Statement
+W0949,MEA-1990-2,1990,MEA-1990-I0137,0,1,indian_exec,domestic,PRIME MINISTER'S SPEECH,Book on Jawaharlal Nehru Released
+W0951,MEA-1979-53,1979,MEA-1979-I0158,0,1,other,unknown,December,Volume No XXV No 12
+W0957,MEA-1994-11,1994,MEA-1994-I0074,0,1,indian_exec,domestic,POLAND,Meeting between our Prime Minister and Polish President
+W0961,MEA-1979-15,1979,MEA-1979-I0047,0,1,indian_exec,bilateral,UNION OF SOVIET SOCIALIST REPUBLICS,Shri Morarji Desai's Speech at Banquet in Honour of Mr. A. N. Kosygin
+W0965,MEA-1993-28,1993,MEA-1993-I0403,0,1,indian_exec,domestic,THAILAND,India-Thailand Joint commission Meeting from 4-5 November 1993 in New Delhi
+W0969,MEA-1988-15,1988,MEA-1988-I0048,1,1,indian_exec,domestic,HOME AND FOREIGN AFFAIRS,First Nuclear-Propelled Submarine Inducted in Indian Navy -Prime Minister's Speech
+W0971,MEA-1964-45,1964,MEA-1964-I0121,0,1,indian_exec,bilateral,CAIRO CONFERENCE OF NON-ALIGNED NATIONS,Prime Minister's Speech at the Working Session
+W0974,MEA-1996-20,1996,MEA-1996-I0123,1,1,other,unknown,June,Volume No XLII No 6
+W0983,MEA-1998-15,1998,MEA-1998-I0058,1,1,indian_exec,bilateral,PAKISTAN,Calling in of Indian High Commissioner by Pakistan Foreign Secretary
+W0991,MEA-1998-7,1998,MEA-1998-I0051,0,1,indian_exec,domestic,INDIA,Underground Nuclear Tests
+W0996,MEA-1992-32,1992,MEA-1992-I0172,0,1,other,unknown,May,Volume No XXXVIII NO 5
+W0997,MEA-1992-39,1992,MEA-1992-I0234,1,1,indian_exec,bilateral,LTTE,Visit of Prime Minister to Japan
+W1003,MEA-1969-52,1969,MEA-1969-I0148,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Shri Azim Husain's Statement in Political Committee on Disarmament
+W1005,MEA-1991-3,1991,MEA-1991-I0046,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Pakistan's Nuclear Programme
+W1006,MEA-1995-10,1995,MEA-1995-I0127,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Visit of the United States Under Secretary of State forPolitical Affairs
+W1009,MEA-1977-12,1977,MEA-1977-I0067,0,1,indian_exec,domestic,HOME AND FOREIGN AFFAIRS,Shri Vajpayee's Speech in Lok Sabha
+W1012,MEA-1968-95,1968,MEA-1968-I0153,0,1,indian_exec,bilateral,VENEZUELA,"Prime Minister's Speech at State, Banquet"
+W1019,MEA-1994-23,1994,MEA-1994-I0196,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Seven Indian Soldiers killed in Somalia
+W1020,MEA-1972-6,1972,MEA-1972-I0040,0,1,joint,bilateral,PEOPLE'S REPUBLIC OF BANGLA DESH,Joint Declaration of Prime Ministers of India and Bangla Desh
+W1024,MEA-1963-75,1963,MEA-1963-I0214,0,1,joint,bilateral,UNITED STATES OF AMERICA,U.S. Loan for Tarapur Atomic Power Plant : Agreement Signed
+W1025,MEA-1994-14,1994,MEA-1994-I0127,0,1,indian_exec,bilateral,UNITED STATES OF AMERICA,"Address by Mr. P. V. Narasimha Rao, Prime Minister of India toa Joint Meeting of the United States Congress"
+W1028,MEA-1972-8,1972,MEA-1972-I0066,0,1,indian_exec,domestic,FOREIGN AFFAIRS DEBATE IN PARLIAMENT,Deputy Minister of External Affairs' Statement in Reply to the Debate on
+W1032,MEA-1994-32,1994,MEA-1994-I0318,0,1,indian_exec,domestic,SOUTH AFRICA,"Visit of Mr. Aziz Pahad, Deputy Foreign Minister of SouthAfrica"
+W1035,MEA-1979-45,1979,MEA-1979-I0131,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Foreign Minister's Address at United Nations General Assembly
+W1039,MEA-1992-8,1992,MEA-1992-I0025,0,1,indian_exec,domestic,PRIME MINISTER'S SPEECHES,79th Indian Science Congress - Prime Minister's Address
+W1045,MEA-1992-21,1992,MEA-1992-I0078,0,1,indian_exec,bilateral,WORLD ECONOMIC FORUM,Prime Minister's Address
+W1049,MEA-1997-2,1997,MEA-1997-I0003,1,1,indian_exec,domestic,INDIA,Prohibition of attack against Nuclear Installations and facilities signed in December 1988 between India and Pakistan
+W1051,MEA-1996-28,1996,MEA-1996-I0140,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Foreign Secretary of Ministry of External Affairs calls on the British High Commissioner
+W1053,MEA-1996-22,1996,MEA-1996-I0128,1,1,indian_exec,multilateral,INDIA,Foreign Secretary's Opening Remarks on Current Status of CTBT Negotiations and India's Position
+W1060,MEA-1962-18,1962,MEA-1962-I0032,0,1,indian_exec,domestic,INTERNATIONAL AFFAIRS,Prime Minister's Reply To Lok Sabha Debate On President's Address
+W1066,MEA-1998-42,1998,MEA-1998-I0119,0,1,indian_exec,multilateral,MULTILATERAL,Address by the Prime Minister of India at the XII NAM Summit at Durban
+W1071,MEA-1992-26,1992,MEA-1992-I0119,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Mr. Solanki Calls on President Kravchuk of Ukraine
+W1075,MEA-1994-28,1994,MEA-1994-I0243,0,1,other,unknown,October,Volume No XL NO 10
+W1077,MEA-1994-31,1994,MEA-1994-I0278,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Nuclear Arms Race in the Sub-Continent
+W1081,MEA-1979-10,1979,MEA-1979-I0034,0,1,indian_exec,bilateral,SRI LANKA,Prime Minister's Address to Sri Lanka Parliament
+W1086,MEA-1996-5,1996,MEA-1996-I0020,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Canada on India's Nuclear Tests
+W1087,MEA-1998-1,1998,MEA-1998-I0000,0,1,other,bilateral,FRONT MATTER,
+W1092,MEA-1990-9,1990,MEA-1990-I0233,0,1,indian_exec,multilateral,UNESCO,International Atomic Energy Agency General Conference at Vienna
+W1099,MEA-1980-15,1980,MEA-1980-I0192,0,1,indian_exec,bilateral,ZAMBIA,President N. Sanjiva Reddy's Speech at Banquet in Honour of President
+W1101,MEA-1995-20,1995,MEA-1995-I0248,0,1,indian_exec,bilateral,MALAYSIA,Prime Minister Rao Calls for a World Order free from Politicalpower play
+W1102,MEA-1977-35,1977,MEA-1977-I0198,0,1,joint,bilateral,YUGOSLAVIA,Joint Communique
+W1106,MEA-1986-93,1986,MEA-1986-I0210,0,1,indian_exec,multilateral,SAARC,Concluding Statement by Shri Rajiv Gandhi
+W1111,MEA-1972-31,1972,MEA-1972-I0257,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Samar Sen's Statement at U N on Implementation of the Declaration on Security
+W1117,MEA-1993-1,1993,MEA-1993-I0000,0,1,other,bilateral,FRONT MATTER,
+W1119,MEA-1965-77,1965,MEA-1965-I0155,0,1,other,unknown,October,Volume No XI No 10
+W1120,MEA-1995-5,1995,MEA-1995-I0035,1,1,indian_exec,domestic,INDIA,India's position on the proposal to ban fissile material production
+W1122,MEA-1963-30,1963,MEA-1963-I0119,0,1,indian_exec,bilateral,GHANA,Shri Dinesh Singh's Message to Ghana on its National Day
+W1125,MEA-1987-46,1987,MEA-1987-I0075,0,1,indian_exec,multilateral,DISARMAMENT,Statement by Shri K. Natwar Singh in the Conference onDisarmament
+W1127,MEA-1973-47,1973,MEA-1973-I0321,0,1,indian_exec,multilateral,HUMAN RIGHTS DAY,Shri G. S. Pathak's Presidential Address
+W1135,MEA-1992-7,1992,MEA-1992-I0025,0,1,indian_exec,domestic,PRIME MINISTER'S SPEECHES,79th Indian Science Congress - Prime Minister's Address
+W1140,MEA-1979-16,1979,MEA-1979-I0048,0,1,joint,bilateral,UNION OF SOVIET SOCIALIST REPUBLICS,Indo-Soviet Joint Communique
+W1145,MEA-1986-21,1986,MEA-1986-I0050,1,1,indian_exec,domestic,SWEDEN,Prime Minister's Tribute to Olof Palme
+W1153,MEA-1979-52,1979,MEA-1979-I0133,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Shri Barua's Address at the United Nations General Assembly
+W1158,MEA-1968-99,1968,MEA-1968-I0162,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Shri Azim Husain's Statement in Political Committee on Disarmament
+W1161,MEA-1965-46,1965,MEA-1965-I0086,0,1,indian_exec,bilateral,CANADA,Prime Minister's Speech St McGill University
+W1175,MEA-1985-123,1985,MEA-1985-I0257,0,1,joint,multilateral,SARC,Text of Six-Nation Message
+W1176,MEA-1977-7,1977,MEA-1977-I0048,0,1,indian_exec,bilateral,UNION OF SOVIET SOCIALIST REPUBLICS,Shri Vajpayee's Speech at Lunch in Honour of H.E. Gromyko
+W1177,MEA-1985-55,1985,MEA-1985-I0129,0,1,indian_exec,bilateral,PRIME MINISTER'S TOUR ABROAD,Prime Minister's Address to the U.S. Congress
+W1180,MEA-1995-7,1995,MEA-1995-I0042,1,1,indian_exec,domestic,INDIA,The Consultative Committee meeting of the Ministry of ExternalAffairs
+W1187,MEA-1984-21,1984,MEA-1984-I0084,0,1,indian_exec,multilateral,NON-ALIGNMENT,Prime Minister's Interview with Journalists from News Agenciesof Non-Aligned Countries
+W1194,MEA-1962-36,1962,MEA-1962-I0050,0,1,indian_exec,domestic,INTERNATIONAL AFFAIRS,Prime Minister's Reply to Rajya Sabha Debate on President's Address Prime Minister Nehru made the following
+W1196,MEA-1997-5,1997,MEA-1997-I0114,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENT,Amendment to US Foreign Assistance Act
+W1199,MEA-1995-35,1995,MEA-1995-I0380,1,1,other,unknown,December,Volume No XLI NO 12
+W1203,MEA-1975-38,1975,MEA-1975-I0179,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Statement by Representative of India on Disarmament
+W1205,MEA-1971-18,1971,MEA-1971-I0204,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Indian Delegate Shri Banerjee's Address on Disarmament at U.N. First Committee
+W1207,MEA-1993-22,1993,MEA-1993-I0323,0,1,indian_exec,domestic,LATIN AMERICAN STATES,"Minister of State for External Affairs, Shri Salman Khurshid Visits Argentina"
+W1214,MEA-1993-14,1993,MEA-1993-I0160,0,1,indian_exec,bilateral,BELARUS,"Declaration on Principles and Directions of Cooperation between the Republic of India and the Republic of Belarus During their meeting in New Delhi on May 12, 1993 during the State visit to the Republic of India of the Chairman of the"
+W1216,MEA-1969-54,1969,MEA-1969-I0148,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Shri Azim Husain's Statement in Political Committee on Disarmament
+W1217,MEA-1963-35,1963,MEA-1963-I0136,0,1,joint,bilateral,NEPAL,Joint Communique
+W1219,MEA-1973-26,1973,MEA-1973-I0193,0,1,joint,multilateral,COMMONWEALTH HEADS OF GOVERNMENT CONFERENCE,Communique of Commonwealth Heads of Government Conference
+W1220,MEA-1971-15,1971,MEA-1971-I0187,0,1,joint,bilateral,YUGOSLAVIA,Joint Communique on Indo-Yugoslav Talks
+W1227,MEA-1990-3,1990,MEA-1990-I0187,0,1,joint,domestic,UNION OF SOVIET SOCIALIST REPUBLICS,Indo-Soviet Statement
+W1228,MEA-1998-5,1998,MEA-1998-I0050,1,1,indian_exec,bilateral,CHINA,Nuclear Tests conducted by India
+W1229,MEA-1995-8,1995,MEA-1995-I0063,1,1,indian_exec,domestic,UNITED STATES OF AMMRICA,"Article on February 11, 1995 on 'US PUSHING INDIA INTO NPTTHROUGH THE BACK DOOR'"
+W1235,MEA-1974-60,1974,MEA-1974-I0209,0,1,joint,bilateral,SUDAN,Indo-Sudan Joint Communique
+W1237,MEA-1973-37,1973,MEA-1973-I0286,0,1,foreign,bilateral,UNION OF SOVIET SOCIALIST REPUBLICS,Mr. Leonid Brezhnev's Speech at Civic Reception
+W1238,MEA-1982-61,1982,MEA-1982-I0142,0,1,indian_exec,bilateral,UNION OF SOVIET SOCIALIST REPUBLICS,Prime Minister Indira Gandhi's Message on Soviet Television
+W1241,MEA-1966-53,1966,MEA-1966-I0085,1,1,joint,bilateral,UNITED STATES OF AMERICA,Indo-U.S. Mineral Exploration Agreement
+W1248,MEA-1991-42,1991,MEA-1991-I0256,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Visit of US Under Secretary of State for International Security
+W1251,MEA-1994-21,1994,MEA-1994-I0183,0,1,indian_exec,multilateral,INDIA,Foreign Secretary Shri K. Srinivasan's visit to number ofcountries
+W1253,MEA-1999-16,1999,MEA-1999-I0131,1,1,indian_exec,domestic,UNITED STATES OF AMERICA,"In response to questions, the Spokesman said"
+W1255,MEA-1998-21,1998,MEA-1998-I0074,1,1,indian_exec,bilateral,IRAN,Visit of Foreign Minister of the Islamic Republic of Iran
+W1262,MEA-1973-41,1973,MEA-1973-I0290,0,1,foreign,domestic,UNION OF SOVIET SOCIALIST REPUBLICS,Mr. Brezhnev's Address to Parliament
+W1263,MEA-1985-102,1985,MEA-1985-I0226,1,1,indian_exec,multilateral,PRIME MINISTER'S TOUR ABROAD,Prime Minister's Address to the General Assembly of UnitedNations on the 40th Anniversay
+W1265,MEA-1992-5,1992,MEA-1992-I0014,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Senator Larry Pressler's Meeting with Indian Leaders
+W1269,MEA-1984-1,1984,MEA-1984-I0009,0,1,indian_exec,domestic,HOME AND FOREIGN AFFAIRS,"Four Years of Sustained Effort to Strengthen Country, ReviveEconomy: Prime Minister's Broadcast to Nation"
+W1270,MEA-1996-31,1996,MEA-1996-I0169,0,1,indian_exec,bilateral,MAURITIUS,"Speech by Shri Deve Gowda, Prime Minister at the banquet hosted in honour of Dr. Navinchandra Ramgoolam, Prime Minister of Mauritius"
+W1275,MEA-1966-22,1966,MEA-1966-I0038,0,1,indian_exec,domestic,INTERNATIONAL AFFAIRS,Prime Minister's Reply to Lok Sabha Debate on President's Address
+W1284,MEA-1979-2,1979,MEA-1979-I0003,0,1,indian_exec,bilateral,AUSTRALIA,Shri Desai's Speech at Banquet for Australian Premier
+W1288,MEA-1993-15,1993,MEA-1993-I0183,0,1,indian_exec,domestic,MALDIVES,Visit of Maldives Foreign Minister for Discussions on Trade and Tourism with Indian Leaders
+W1298,MEA-1979-7,1979,MEA-1979-I0019,1,1,joint,domestic,UNION OF SOVIET SOCIALIST REPUBLICS,India and Soviet Union Sign Agreement for Peaceful Utilization of Atomic Energy
+W1299,MEA-1962-67,1962,MEA-1962-I0108,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Shri Arthur Lail's Statement on Suspension A Nuclear Tests
+W1300,MEA-1967-61,1967,MEA-1967-I0100,0,1,indian_exec,multilateral,DISARMAMENT CONFERENCE,Shri V. C. Trivedi's Statement on Non-proliferation of Nuclear Weapons.
+W1301,MEA-1971-12,1971,MEA-1971-I0169,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Statement. on World Security
+W1303,MEA-1978-33,1978,MEA-1978-I0144,0,1,indian_exec,multilateral,NAMIBIA,Text of Shri Vajpayee's Speech at Special Session of U.N. General Assembly on Namibia
+W1308,MEA-1989-33,1989,MEA-1989-I0174,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Export of Thionyl Chloride
+W1315,MEA-1995-3,1995,MEA-1995-I0021,0,1,other,unknown,February,Volume No XLI NO 2
+W1317,MEA-1989-42,1989,MEA-1989-I0215,0,1,indian_exec,multilateral,INTERNATIONAL ORGANISATIONS,Prime Minister's Address at the Ninth Non-aligned Summit
+W1323,MEA-1984-41,1984,MEA-1984-I0119,0,1,foreign,domestic,JAPAN,Japanese Prime Minister's Address to MPs
+W1326,MEA-1992-18,1992,MEA-1992-I0066,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Meeting of Prime Minister with Kazakhstan President
+W1327,MEA-1986-126,1986,MEA-1986-I0227,0,1,joint,bilateral,SOVIET UNION,Delhi Declaration on Principles for a Nuclear-Weapon Free andNon-violent World
+W1333,MEA-1973-13,1973,MEA-1973-I0142,0,1,indian_exec,bilateral,AUSTRALIA,"Prime Minister Shrimati Indira Gandhi's Speech at Banquet in Honour of Australian Prime Minister Prime Minister, Shrimati Indira Gandhi"
+W1335,MEA-1995-6,1995,MEA-1995-I0042,0,1,indian_exec,domestic,INDIA,The Consultative Committee meeting of the Ministry of ExternalAffairs
+W1341,MEA-1995-27,1995,MEA-1995-I0306,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,A Comprehensive Nuclear Test Ban Treaty
+W1345,MEA-1981-12,1981,MEA-1981-I0045,0,1,indian_exec,domestic,YUGOSLAVIA,"Prime Minister's Message for Yugoslav Newspaper ""Borba"" on Non-alignment"
+W1357,MEA-1996-8,1996,MEA-1996-I0063,0,1,indian_exec,domestic,SWEDEN,Secretary West Shri Vinod Grover receives Swedish Counterpart for Bilateral Consultations
+W1362,MEA-1978-23,1978,MEA-1978-I0108,0,1,indian_exec,multilateral,INDIA AND DISARMAMENT,Shri Vajpayee's Address at inauguration of Workshop on Disarmament
+W1363,MEA-1968-49,1968,MEA-1968-I0083,0,1,indian_exec,multilateral,INDIA IN THE UNITED NATIONS,Shri G. Parthasarathi's Statement on Security Assurances to
+W1368,MEA-1968-85,1968,MEA-1968-I0129,0,1,joint,bilateral,CHILE,Joint Communique an Prime Minister's Visit
+W1370,MEA-1976-11,1976,MEA-1976-I0066,0,1,indian_exec,bilateral,SWEDEN,Shri Chavan's Speech at Dinner in Honour of Swedish Foreign Minister
+W1378,MEA-1979-41,1979,MEA-1979-I0122,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Prime Minister's Address to SEA Regional Conference of W.H.O.
+W1380,MEA-1963-60,1963,MEA-1963-I0167,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Shri Asoka Mehta's Statement in the Economic Committee
+W1383,MEA-1996-24,1996,MEA-1996-I0129,0,1,indian_exec,multilateral,INDIA,Statement in C.D. Plenary on CTBT
+W1386,MEA-1994-3,1994,MEA-1994-I0014,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Joint US-Russian Moscow Declaration on Non-Proliferation
+W1387,MEA-1970-5,1970,MEA-1970-I0029,0,1,indian_exec,multilateral,DISARMAMENT,Shri Azim Husain's Statement at Conference of Committee on Disarmament
+W1392,MEA-1998-62,1998,MEA-1998-I0159,0,1,indian_exec,domestic,INDIA,Parliamentary Consultation Committee of Ministry of External Affairs
+W1394,MEA-1994-10,1994,MEA-1994-I0055,1,1,indian_exec,domestic,UNITED STATES OF AMERICA,India's response to President Clinton's reply to the remarks ofthe newly appointed Ambassador of Pakistan to the USA
+W1402,MEA-1998-23,1998,MEA-1998-I0080,0,1,indian_exec,bilateral,UNITED STATES OF AMERICA,"US-China ""Joint Statement on South Asia"""
+W1414,MEA-1970-17,1970,MEA-1970-I0119,0,1,indian_exec,multilateral,CONFERENCE OF NON-ALIGNED COUNTRIES,Prime Minister's Address
+W1416,MEA-1976-45,1976,MEA-1976-I0218,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Statement by Shri B. C. Mishra on Disarmament
+W1417,MEA-1963-57,1963,MEA-1963-I0163,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Shrimati Vijaya Lakshmi Pandit's Statement in the Political Committee on China's Refusal to Sign the Test Ban Treaty
+W1421,MEA-1995-13,1995,MEA-1995-I0190,1,1,indian_exec,domestic,INDIA,India on NPT
+W1428,MEA-1962-79,1962,MEA-1962-I0141,0,1,indian_exec,domestic,PEOPLE'S REPUBLIC OF CHINA,Prime Minister's Statement in Rajya Sabha
+W1429,MEA-1964-35,1964,MEA-1964-I0112,0,1,indian_exec,bilateral,UNION OF SOVIET SOCIALIST REPUBLICS,President's Speech at the Luncheon in Moscow on September 12
+W1430,MEA-1998-66,1998,MEA-1998-I0180,0,1,indian_exec,bilateral,DPRK,TEXT OF EAM'S MESSAGE
+W1437,MEA-1998-6,1998,MEA-1998-I0050,0,1,indian_exec,bilateral,CHINA,Nuclear Tests conducted by India
+W1439,MEA-1991-30,1991,MEA-1991-I0197,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Non Applicability of Pressler Amendment to India
+W1440,MEA-1964-19,1964,MEA-1964-I0024,0,1,indian_exec,multilateral,GENEVA CONFERENCE ON DISARMAMENT,Shri V. C. Trivedi's Statements on Disarmament
+W1446,MEA-1985-109,1985,MEA-1985-I0240,0,1,joint,domestic,GERMAN DEMOCRATIC REPUBLIC,Shri Venkataraman Concludes GDR Visit - Joint Press Release
+W1447,MEA-1979-65,1979,MEA-1979-I0166,0,1,indian_exec,multilateral,HOME AND FOREIGN AFFAIRS,Indian Delegate Reiterates India's Stand for Peaceful Use of Atomic Energy
+W1450,MEA-1988-64,1988,MEA-1988-I0212,0,1,indian_exec,multilateral,PRIME MINISTER'S TOUR ABROAD,Action Plan for ushering in a nuclear-weapon-free and Non-Violent World Order (Annexure to Prime Minister's U.N. Address on Disarmament)
+W1456,MEA-1989-24,1989,MEA-1989-I0092,0,1,indian_exec,domestic,HOME AND ABROAD,Pakistan's Nuclear Programme and Military Build-up CausesConcern
+W1458,MEA-1990-13,1990,MEA-1990-I0233,1,1,indian_exec,multilateral,UNESCO,International Atomic Energy Agency General Conference at Vienna
+W1460,MEA-1975-56,1975,MEA-1975-I0207,1,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Statement by Shri B. C. Mishra on Nuclear Free Zone
+W1464,MEA-1993-21,1993,MEA-1993-I0322,1,1,indian_exec,domestic,LATIN AMERICAN STATES,"The Minister of State for External Affairs, Shri Salman Khurshid Visits Brazil"
+W1465,MEA-1993-19,1993,MEA-1993-I0271,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,President Clinton's Recent Announcement Extending the US Moratorium on Nuclear Test
+W1468,MEA-1988-97,1988,MEA-1988-I0247,0,1,indian_exec,bilateral,PRIME MINISTER'S TOUR ABROAD,Prime Minister's Banquet Speech in Madrid
+W1469,MEA-1988-128,1988,MEA-1988-I0342,0,1,indian_exec,domestic,HOME AND FOREIGN AFFAIRS,A Nuclear Weapon Free and Non-Violent World Order
+W1479,MEA-1966-4,1966,MEA-1966-I0017,0,1,indian_exec,multilateral,DISARMAMENT CONFERENCE,Shri V. C. Trivedi's Speech in General Debate of Eighteen-Nation Disarmament Committee
+W1483,MEA-1976-4,1976,MEA-1976-I0013,0,1,indian_exec,bilateral,INDIA AND THE UNITED NATIONS,"Prime Minister's Address to 25th Pugwash Conference at Madras Addressing the 25th Pugwash Conference on Science and World Affairs, the Prime Minister, Shrimati Indira Gandhi,"
+W1503,MEA-1963-4,1963,MEA-1963-I0029,0,1,indian_exec,domestic,PEOPLE'S REPUBLIC OF CHINA,Prime Minister's Statement in Rajya Sabha on Colombo Proposals
+W1512,MEA-1994-22,1994,MEA-1994-I0195,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Spokesman's Statement on Pakistan as Terrorist State
+W1524,MEA-1984-33,1984,MEA-1984-I0114,0,1,indian_exec,domestic,DISARMAMENT,Prime Minister's Interview with NBC and CBS
+W1529,MEA-1964-85,1964,MEA-1964-I0170,0,1,indian_exec,domestic,UNITED KINGDOM,Prime Minister's Press Conference at Marlborough House
+W1533,MEA-1995-31,1995,MEA-1995-I0329,0,1,indian_exec,multilateral,CARTAGENA,The Role of Non-alignment meeting by the Ministerial Level
+W1536,MEA-1994-6,1994,MEA-1994-I0038,0,1,indian_exec,multilateral,INTERNATIONAL ORGANISATIONS,First Right of Reply Exercised by Dr. Farooq Abdullah at 50thSession ofUNHRC at Geneva
+W1550,MEA-1967-24,1967,MEA-1967-I0051,0,1,indian_exec,multilateral,DISARMAMENT CONFERENCE,Shri V. C. Trivedi's Statement in the Eighteen-Nation Committee on Disarmament
+W1551,MEA-1992-36,1992,MEA-1992-I0228,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Visit of Acting Foreign Secretary of Austria to India
+W1555,MEA-1968-6,1968,MEA-1968-I0029,0,1,indian_exec,multilateral,DISARMAMENT CONFERENCE,Shri Azim Husain's Statement in Eighteen-Nation Committee on Disarmament
+W1556,MEA-1966-64,1966,MEA-1966-I0099,0,1,indian_exec,bilateral,UNITED STATES OF AMERICA,U.S. Loan for Indian Power Projects
+W1560,MEA-1993-5,1993,MEA-1993-I0027,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Indo-Russian Talks
+W1569,MEA-1975-33,1975,MEA-1975-I0144,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Dr. H. N. Sethna's Statement at International Atomic Energy Agency
+W1578,MEA-1972-5,1972,MEA-1972-I0034,1,1,joint,bilateral,FRANCE,Protocols on French Assistance
+W1584,MEA-1986-131,1986,MEA-1986-I0232,0,1,indian_exec,domestic,SOVIET UNION,Shri Tiwari's Statement in Parliament on Moscow Visit
+W1585,MEA-1996-19,1996,MEA-1996-I0122,1,1,indian_exec,domestic,UNITED STATES OF AMERICA,The US Decision on Nuclear Weapon Programme and Transfer of Sophisticated US Arms to Pakistan under the Brown Amendment
+W1596,MEA-1991-37,1991,MEA-1991-I0223,1,1,indian_exec,multilateral,OFFICIAL SPOKESMAN'S STATEMENTS,Measures of Nuclear Disarmament Announced by the Soviet Union
+W1597,MEA-1995-1,1995,MEA-1995-I0001,1,1,indian_exec,domestic,CHINA,"India, China Pact on Uranium Supply"
+W1598,MEA-1994-5,1994,MEA-1994-I0035,0,1,indian_exec,domestic,INTERNATIONAL ORGANISATIONS,Shri Dinesh Singh Meets the Foreign Ministers of the EuropeanUnion Troika
+W1614,MEA-1984-31,1984,MEA-1984-I0114,0,1,indian_exec,domestic,DISARMAMENT,Prime Minister's Interview with NBC and CBS
+W1625,MEA-1990-11,1990,MEA-1990-I0233,0,1,indian_exec,multilateral,UNESCO,International Atomic Energy Agency General Conference at Vienna
+W1626,MEA-1987-76,1987,MEA-1987-I0209,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Pak Nuclear Bomb
+W1628,MEA-1985-133,1985,MEA-1985-I0281,0,1,indian_exec,multilateral,SOUTH ASIAN REGIONAL COOPERATION,Text of Prime Minister's Address
+W1630,MEA-1978-68,1978,MEA-1978-I0245,0,1,indian_exec,bilateral,CUBA,Text of Speech of Shri Vajpayee at Dinner for H.E. Mr. Peoli
+W1636,MEA-1999-8,1999,MEA-1999-I0027,0,1,joint,bilateral,PAKISTAN,"Lahore Declaration Following is the text of the Lahore Declaration signed by the Prime Ministers of India and Pakistan in Lahore on Feb 21, 1999:"
+W1641,MEA-1998-68,1998,MEA-1998-I0182,0,1,indian_exec,domestic,INDIA,"Prime Minister's Statement in Parliament on ""Bilateral Talks with United States (15th December 1998)"
+W1645,MEA-1996-7,1996,MEA-1996-I0032,0,1,joint,bilateral,ANNEXURE I,Joint Indo-Brazilian Declaration
+W1648,MEA-1992-6,1992,MEA-1992-I0024,0,1,indian_exec,domestic,PRESIDENT'S SPEECH,President's Republic Day Eve Broadcast
+W1659,MEA-1974-4,1974,MEA-1974-I0030,0,1,joint,bilateral,FRANCE,Protocols on French Development Assistance to India
+W1681,MEA-1975-24,1975,MEA-1975-I0084,0,1,joint,bilateral,ARAB REPUBLIC OF EGYPT,India-Egypt Joint Communique
+W1683,MEA-1969-18,1969,MEA-1969-I0043,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Shri Azim Hussain's Statement on Disarmament
+W1684,MEA-1987-62,1987,MEA-1987-I0117,0,1,indian_exec,domestic,SOVIET UNION,Shri N. D. Tiwari Hosts Dinner in Honour of Mr. Dobrynin
+W1689,MEA-1996-17,1996,MEA-1996-I0108,0,1,indian_exec,bilateral,PAKISTAN,Sophisticated arms to Pakistan by U.S.
+W1694,MEA-1973-16,1973,MEA-1973-I0148,0,1,indian_exec,bilateral,CANADA,Prime Minister's Address to Joint Session of Canadian Parliament
+W1700,MEA-1998-70,1998,MEA-1998-I0182,0,1,indian_exec,domestic,INDIA,"Prime Minister's Statement in Parliament on ""Bilateral Talks with United States (15th December 1998)"
+W1704,MEA-1991-33,1991,MEA-1991-I0203,0,1,indian_exec,bilateral,PRIME MINISTER'S SPEECHES,Inauguration Address at Golden Jubilee Celebrations of CSIR
+W1708,MEA-1993-4,1993,MEA-1993-I0026,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Meeting between the Indian Prime Minister and British PrimeMinister
+W1710,MEA-1996-36,1996,MEA-1996-I0239,0,1,indian_exec,domestic,KAZAKSTAN,"Visit to India by the President of the Republic of Kazakstan, His Excellency Mr. Nursultan Nazarbaev"
+W1711,MEA-1989-39,1989,MEA-1989-I0215,0,1,indian_exec,multilateral,INTERNATIONAL ORGANISATIONS,Prime Minister's Address at the Ninth Non-aligned Summit
+W1716,MEA-1962-74,1962,MEA-1962-I0114,0,1,foreign,bilateral,MEXICO,Reply by the Mexican President
+W1719,MEA-1990-7,1990,MEA-1990-I0233,1,1,indian_exec,multilateral,UNESCO,International Atomic Energy Agency General Conference at Vienna
+W1725,MEA-1998-65,1998,MEA-1998-I0175,0,1,joint,bilateral,U.S.A.,Joint Press Statement issued at Rome after Indo-US Talks
+W1733,MEA-1994-7,1994,MEA-1994-I0041,0,1,indian_exec,multilateral,INTERNATIONAL ORGANISATIONS,"Summary of the Finance Minister's Press Conference onFeb 03, 1994at Geneva"
+W1742,MEA-1995-25,1995,MEA-1995-I0299,0,1,indian_exec,domestic,JAPAN,"Visit of the External Affairs Minister of India, Mr. PranabMukherjee to Japan"
+W1743,MEA-1962-24,1962,MEA-1962-I0037,0,1,indian_exec,domestic,FOREIGN AND HOME AFFAIRS,President's Address to Parliament
+W1754,MEA-1992-37,1992,MEA-1992-I0231,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Alleged Illicit Import of Arms by India
+W1758,MEA-1984-22,1984,MEA-1984-I0084,0,1,indian_exec,multilateral,NON-ALIGNMENT,Prime Minister's Interview with Journalists from News Agenciesof Non-Aligned Countries
+W1761,MEA-1991-40,1991,MEA-1991-I0255,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Consultative Committee Meeting
+W1763,MEA-1988-83,1988,MEA-1988-I0238,1,1,indian_exec,bilateral,PRESIDENT'S TOUR ABROAD,President's Speech at the Unveiling of Mahatma Gandhi's Statuein Moscow
+W1767,MEA-1962-21,1962,MEA-1962-I0033,0,1,indian_exec,domestic,INTERNATIONAL AFFAIRS,Prime Minister's Reply to Rajya Sabha Debate on President's Address
+W1768,MEA-1965-15,1965,MEA-1965-I0027,0,1,indian_exec,bilateral,FRANCE,Prime Minister's Speech at Dinner in honour of M. Pompidou
+W1770,MEA-1998-75,1998,MEA-1998-I0189,0,1,joint,bilateral,RUSSIA,Indo-Russian Press Statement
+W1772,MEA-1962-11,1962,MEA-1962-I0022,0,1,indian_exec,multilateral,GENEVA DISARMAMENT CONFERENCE,Shri Krishna Menon's Statement
+W1775,MEA-1991-1,1991,MEA-1991-I0021,0,1,other,unknown,February,Volume No XXXVII NO 2
+W1777,MEA-1964-25,1964,MEA-1964-I0051,0,1,multilateral_text,multilateral,SECOND AFRO-ASIAN CONFERENCE,Final Communique
+W1778,MEA-1992-43,1992,MEA-1992-I0369,1,1,indian_exec,bilateral,NATIONAL INTEGRATION COUNCIL,Prime Minister's Address at the Parliamentary ConsultativeCommittee
+W1787,MEA-1967-77,1967,MEA-1967-I0137,0,1,indian_exec,domestic,INTERNATIONAL AFFAIRS,Prime Minister's Statement in Parliament on her Visit Abroad
+W1788,MEA-1991-16,1991,MEA-1991-I0174,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Prime Minister's Message to President Bush
+W1791,MEA-1994-19,1994,MEA-1994-I0171,0,1,other,unknown,August,Volume No XL NO 8
+W1792,MEA-1995-23,1995,MEA-1995-I0275,0,1,other,unknown,September,Volume No XLI NO 9
+W1797,MEA-1981-40,1981,MEA-1981-I0161,0,1,indian_exec,multilateral,INDIA IN UNITED NATIONS ORGANISATION,"Minister of External Affairs, P. V. Narasimha Rao's Address to UN General Assembly"
+W1800,MEA-1991-11,1991,MEA-1991-I0146,0,1,indian_exec,domestic,DOMESTIC,New Industrial Policy 1991
+W1802,MEA-1991-5,1991,MEA-1991-I0113,0,1,indian_exec,domestic,DPRK,Indian Parliamentary Delegation in Pyongyang
+W1806,MEA-1965-70,1965,MEA-1965-I0119,0,1,indian_exec,multilateral,INDIA IN THE UNITED NATIONS,Shri V. C. Trivedi's Statement in the Disarmament Commission
+W1809,MEA-1977-29,1977,MEA-1977-I0146,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,"Shri Vajpayee's Address to General Assembly Session Address bit Shri Atal Bihari Vajpayee, Minister of External Affairs, on October 4."
+W1811,MEA-1988-42,1988,MEA-1988-I0200,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Pakistan's Anti-Indian Propaganda
+W1813,MEA-1983-46,1983,MEA-1983-I0150,0,1,indian_exec,multilateral,UNITED NATIONS,UN Population Award for Shrimati Indira Gandhi
+W1815,MEA-1998-39,1998,MEA-1998-I0118,0,1,indian_exec,multilateral,UNITED NATIONS,The Address of the Prime Minister of India to the 53rd U.N. General Assembly
+W1818,MEA-1992-12,1992,MEA-1992-I0059,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Consultative Committee of Parliament attached with Ministry of External Affairs
+W1827,MEA-1995-14,1995,MEA-1995-I0228,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Visit of External Affairs Minister to Bonn
+W1828,MEA-1974-34,1974,MEA-1974-I0129,0,1,indian_exec,domestic,INTERNATIONAL AFFAIRS,Sardar Swaran Singh's Statement in Rajya Sabha Initiating Debate Initiating the debate on 'the present
+W1835,MEA-1979-8,1979,MEA-1979-I0028,0,1,indian_exec,bilateral,PEOPLE'S REPUBLIC OF CHINA,Shri Atal Bihari Vajpayee's Speech at Banquet
+W1844,MEA-1977-13,1977,MEA-1977-I0068,0,1,indian_exec,domestic,INDIA AND THE COMMONWEALTH,Prime Minister's Speech in Lok Sabha
+W1848,MEA-1994-15,1994,MEA-1994-I0129,0,1,indian_exec,domestic,BELIZE,Visit of Belize Deputy Prime Minister to India
+W1849,MEA-1992-22,1992,MEA-1992-I0078,0,1,indian_exec,bilateral,WORLD ECONOMIC FORUM,Prime Minister's Address
+W1851,MEA-1971-20,1971,MEA-1971-I0204,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Indian Delegate Shri Banerjee's Address on Disarmament at U.N. First Committee
+W1854,MEA-1996-30,1996,MEA-1996-I0166,1,1,indian_exec,domestic,INDIA,"Appointment of the Vice-President of India, Shri K. R. Narayanan as the President of the Indian Council for Cultural Relations"
+W1859,MEA-1990-10,1990,MEA-1990-I0233,0,1,indian_exec,multilateral,UNESCO,International Atomic Energy Agency General Conference at Vienna
+W1866,MEA-1986-2,1986,MEA-1986-I0004,0,1,indian_exec,domestic,DISARMAMENT,Indira Gandhi Memorial Lecture - Prime Minister's Speech
+W1870,MEA-1982-56,1982,MEA-1982-I0139,0,1,indian_exec,bilateral,UNION OF SOVIET SOCIALIST REPUBLICS,Text of Prime Minister Indira Gandhi's Speech
+W1885,MEA-1998-40,1998,MEA-1998-I0118,0,1,indian_exec,multilateral,UNITED NATIONS,The Address of the Prime Minister of India to the 53rd U.N. General Assembly
+W1886,MEA-1975-44,1975,MEA-1975-I0179,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Statement by Representative of India on Disarmament
+W1892,MEA-1986-66,1986,MEA-1986-I0159,1,1,other,unknown,September,Volume No XXXII NO 9
+W1901,MEA-1998-30,1998,MEA-1998-I0088,0,1,indian_exec,multilateral,INDIA,Prime Minister's address at SAARC Summit
+W1902,MEA-1998-2,1998,MEA-1998-I0006,1,1,joint,bilateral,INDIA,Lists of nuclear installations and facilities to be covered in Agreement on the Prohibition of attack between India
+W1904,MEA-1965-47,1965,MEA-1965-I0087,0,1,joint,bilateral,CANADA,Joint Communique
+W1911,MEA-1972-1,1972,MEA-1972-I0032,0,1,indian_exec,multilateral,DISARMAMENT,Indian Delegate's Speech at Conference of Committee on Disarmament
+W1912,MEA-1999-1,1999,MEA-1999-I0000,1,1,other,bilateral,FRONT MATTER,
+W1917,MEA-1993-27,1993,MEA-1993-I0401,0,1,joint,domestic,ROMANIA,"India, and Romania Issue Joint Press Statement"
+W1919,MEA-1966-94,1966,MEA-1966-I0151,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Shri V. C. Trivedi's Speech in the Political Committee on Non- proliferation of Nuclear Weapons
+W1920,MEA-1991-38,1991,MEA-1991-I0246,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Visit of EC Parliamentary Delegation
+W1923,MEA-1963-6,1963,MEA-1963-I0032,0,1,indian_exec,multilateral,UNITED STATES OF AMERICA,India-U.S. Cooperation under U. N. Sponsorship on Outer Space Experiments
+W1926,MEA-1966-35,1966,MEA-1966-I0071,0,1,indian_exec,multilateral,DISARMAMENT CONFERENCE,Shri V. C. Trivedi's Statement on General and Complete Disarmament
+W1930,MEA-1985-64,1985,MEA-1985-I0170,0,1,indian_exec,domestic,HOME AND FOREIGN AFFAIRS,Prime Minister's Address from the Red Fort on Independence Day
+W1933,MEA-1968-101,1968,MEA-1968-I0162,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Shri Azim Husain's Statement in Political Committee on Disarmament
+W1937,MEA-1970-12,1970,MEA-1970-I0057,0,1,indian_exec,multilateral,PREPARATORY MEETING OF NON-ALIGNED COUNTRIES,Shri Dinesh Singh's Statement in Plenary Session
+W1939,MEA-1978-17,1978,MEA-1978-I0099,0,1,joint,bilateral,AFGHANISTAN,Joint Communique
+W1941,MEA-1998-61,1998,MEA-1998-I0159,0,1,indian_exec,domestic,INDIA,Parliamentary Consultation Committee of Ministry of External Affairs
+W1943,MEA-1998-13,1998,MEA-1998-I0056,0,1,indian_exec,domestic,INDIA,Suo Moto Statement by Prime Minister Shri Atal Behari Vajpayee
+W1945,MEA-1992-38,1992,MEA-1992-I0232,0,1,indian_exec,domestic,LTTE,The following is reply of Official Spokesman of Ministry ofExternal Affairs New Delhi to queries relating to LTTE
+W1946,MEA-1993-31,1993,MEA-1993-I0427,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,United States Republican Senators call on the Minister of External Affairs
+W1947,MEA-1995-24,1995,MEA-1995-I0284,1,1,indian_exec,domestic,DENMARK,Visit of Prime Minister Rasmussen and Mrs. Lone Dybkjaer toIndia
+W1948,MEA-1968-1,1968,MEA-1968-I0013,0,1,joint,bilateral,UNION OF SOVIET SOCIALIST REPUBLICS,Indo-Soviet Joint Communique
+W1952,MEA-1989-10,1989,MEA-1989-I0031,0,1,indian_exec,bilateral,AUSTRALIA,Banquet in Honour of Australian Premier -- Shri Rajiv Gandhi'sSpeech
+W1961,MEA-1964-50,1964,MEA-1964-I0123,0,1,multilateral_text,multilateral,CAIRO CONFERENCE OF NON-ALIGNED NATIONS,"Cairo Declaration The following is the text of the Final Communique issued at the conclusion of the Conference of Non-aligned Nations in Cairo on October 10,"
+W1963,MEA-1998-49,1998,MEA-1998-I0135,0,1,indian_exec,multilateral,INDIA,Statement by Prime Minister on arrival in New Delhi
+W1966,MEA-1970-6,1970,MEA-1970-I0029,0,1,indian_exec,multilateral,DISARMAMENT,Shri Azim Husain's Statement at Conference of Committee on Disarmament
+W1967,MEA-1990-6,1990,MEA-1990-I0215,1,1,other,unknown,September,Volume No XXXVI NO 9
+W1974,MEA-1993-13,1993,MEA-1993-I0159,0,1,indian_exec,domestic,BELARUS,Belarussian Delegation meeting with Indian Delegation
+W1976,MEA-1994-25,1994,MEA-1994-I0201,0,1,indian_exec,domestic,PAKISTAN,"Suo Moto Statement by Minister of State for External AffairsShri Salman Khurshid in Lok Sabha on August 25, 1994, onPakistan's Nuclear Capability"
+W1978,MEA-1996-29,1996,MEA-1996-I0146,1,1,indian_exec,multilateral,SWITZERLAND,Information by Ambassador Arundhati Ghose to the President of the Conference on Disarmament and the Chairman of the Ad hoc Committee on CTBT Negotiations
+W1982,MEA-1998-74,1998,MEA-1998-I0189,0,1,joint,bilateral,RUSSIA,Indo-Russian Press Statement
+W1986,MEA-1967-22,1967,MEA-1967-I0051,0,1,indian_exec,multilateral,DISARMAMENT CONFERENCE,Shri V. C. Trivedi's Statement in the Eighteen-Nation Committee on Disarmament
+W1990,MEA-1994-9,1994,MEA-1994-I0050,0,1,indian_exec,multilateral,PRIME MINISTER'S ADDRESS,Prime Minister's Address at the Plenary of the World EconomicForum at Davos
+W1991,MEA-1991-10,1991,MEA-1991-I0142,0,1,other,unknown,July,Volume No XXXVII NO 7
+W1992,MEA-1991-2,1991,MEA-1991-I0031,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Gulf
+W1993,MEA-1992-34,1992,MEA-1992-I0197,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,India for Peaceful Use of Nuclear Energy
+W2002,MEA-1999-15,1999,MEA-1999-I0117,1,1,indian_exec,bilateral,ISRAEL,Cooperation between India and Israel
+W2007,MEA-1966-90,1966,MEA-1966-I0151,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Shri V. C. Trivedi's Speech in the Political Committee on Non- proliferation of Nuclear Weapons
+W2009,MEA-1986-70,1986,MEA-1986-I0162,1,1,indian_exec,multilateral,ATOMIC ENERGY,Safety Standards a Must for Nuclear Energy
+W2013,MEA-1977-31,1977,MEA-1977-I0158,0,1,foreign,bilateral,UNION OF SOVIET SOCIALIST REPUBLICS,"H.E. Mr. Brezhnev's Speech at Banquet In Honour of the Prime Minister, Shri Morarji Desai"
+W2021,MEA-1996-27,1996,MEA-1996-I0130,1,1,indian_exec,domestic,INDIA,Foreign Patent Protection Scheme
+W2027,MEA-1980-28,1980,MEA-1980-I0259,0,1,foreign,bilateral,UNION OF SOVIET SOCIALIST REPUBLICS,Mr. Leonid Brezhnev's Address to Members of Parliament
+W2033,MEA-1966-106,1966,MEA-1966-I0175,0,1,indian_exec,domestic,COMMONWEALTH PRIME MINISTERS MEETING,Sardar Swaran Singh's Statement in Parliament
+W2035,MEA-1998-41,1998,MEA-1998-I0118,0,1,indian_exec,multilateral,UNITED NATIONS,The Address of the Prime Minister of India to the 53rd U.N. General Assembly
+W2038,MEA-1992-16,1992,MEA-1992-I0060,0,1,indian_exec,multilateral,OFFICIAL SPOKESMAN'S STATEMENTS,"MOS (EA)'s Address at ""Role of India & China in the Emerging World and UN"
+W2041,MEA-1995-4,1995,MEA-1995-I0021,1,1,other,unknown,February,Volume No XLI NO 2
+W2043,MEA-1968-71,1968,MEA-1968-I0117,0,1,joint,bilateral,BRAZIL,Indo-Brazil Joint Communique
+W2046,MEA-1995-15,1995,MEA-1995-I0234,0,1,indian_exec,domestic,SOUTH AFRICA,India-South Africa Joint Commission
+W2047,MEA-1991-12,1991,MEA-1991-I0152,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Signing of Nuclear Non-Proliferation Treaty
+W2057,MEA-1986-67,1986,MEA-1986-I0160,0,1,indian_exec,multilateral,ATOMIC ENERGY,Special Session of International Atomic Energy Agency - Dr.Raja Ramanna's Statement
+W2067,MEA-1991-26,1991,MEA-1991-I0184,0,1,indian_exec,domestic,PRESEDENT'S SPEECHES,President's Independence Day Eve Broadcast to the Nation
+W2068,MEA-1998-73,1998,MEA-1998-I0183,0,1,indian_exec,domestic,INDIA,"Prime Minister's Response to the Debate in Rajya Sabha Dec 16, 1998"
+W2069,MEA-1978-61,1978,MEA-1978-I0227,0,1,indian_exec,bilateral,UNION OF SOVIET SOCIALIST REPUBLICS,Shri Vajpayee's Speech at Lunch in Moscow
+W2070,MEA-1994-27,1994,MEA-1994-I0228,0,1,indian_exec,bilateral,PAKISTAN,Statement by External Affairs Minister Regarding the SeventhExtraordinary Session of the Islamic Foreign Ministers
+W2075,MEA-1991-35,1991,MEA-1991-I0222,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Visit of Swiss Foreign Minister to India
+W2098,MEA-1965-69,1965,MEA-1965-I0119,0,1,indian_exec,multilateral,INDIA IN THE UNITED NATIONS,Shri V. C. Trivedi's Statement in the Disarmament Commission
+W2099,MEA-1968-30,1968,MEA-1968-I0074,1,1,indian_exec,multilateral,INDIA IN THE UNITED NATIONS,Shri Azim Husain's Statement in Political Committee on Non-proliferation
+W2101,MEA-1965-14,1965,MEA-1965-I0026,0,1,joint,bilateral,FINLAND,Indo-Finnish Joint Communique
+W2104,MEA-1964-15,1964,MEA-1964-I0024,0,1,indian_exec,multilateral,GENEVA CONFERENCE ON DISARMAMENT,Shri V. C. Trivedi's Statements on Disarmament
+W2105,MEA-1998-29,1998,MEA-1998-I0085,1,1,other,unknown,July,Volume No XLIV No 7
+W2111,MEA-1992-25,1992,MEA-1992-I0109,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Indo-EC Talks on Trade
+W2112,MEA-1998-51,1998,MEA-1998-I0144,0,1,joint,bilateral,PAKISTAN,Joint Press Statement
+W2124,MEA-1997-6,1997,MEA-1997-I0152,0,1,joint,bilateral,BURKINA FASO,Joint Statement issued at the end of the visit of the President of Burkina Faso
+W2125,MEA-1990-8,1990,MEA-1990-I0233,0,1,indian_exec,multilateral,UNESCO,International Atomic Energy Agency General Conference at Vienna
+W2133,MEA-1996-33,1996,MEA-1996-I0173,1,1,indian_exec,domestic,UNITED KINGDOM,"Visit of British Foreign Secretary, H.E. Mr. Malcolm Rifkind to India"
+W2139,MEA-1963-55,1963,MEA-1963-I0163,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Shrimati Vijaya Lakshmi Pandit's Statement in the Political Committee on China's Refusal to Sign the Test Ban Treaty
+W2141,MEA-1996-13,1996,MEA-1996-I0081,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Supplies of Critical Nuclear Technologies to Pakistan by US Government
+W2144,MEA-1992-19,1992,MEA-1992-I0067,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Meeting of External Affairs Minister with Kazakhstan President
+W2145,MEA-1987-52,1987,MEA-1987-I0100,0,1,other,unknown,May,Volume No XXXIII NO 5
+W2150,MEA-1994-17,1994,MEA-1994-I0139,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Developments in North Korea
+W2154,MEA-1986-90,1986,MEA-1986-I0204,0,1,other,unknown,November,Volume No XXXII NO 11
+W2155,MEA-1997-4,1997,MEA-1997-I0108,0,1,indian_exec,domestic,INDIA,Nuclear Test Conducted by the USA
+W2159,MEA-1973-5,1973,MEA-1973-I0029,0,1,foreign,bilateral,ZAIRE,Speech of President of Zaire
+W2160,MEA-1965-50,1965,MEA-1965-I0088,0,1,multilateral_text,multilateral,COMMONWEALTH PRIME MINISTERS' CONFERENCE,Final Communique
+W2163,MEA-1976-34,1976,MEA-1976-I0151,0,1,indian_exec,multilateral,MINISTERIAL CONFERENCE ON NON-ALIGNED PRESS AGENCIES POOL,Prime Minister Shrimati Indira Gandhi's Inaugural Address
+W2165,MEA-1984-38,1984,MEA-1984-I0119,0,1,foreign,domestic,JAPAN,Japanese Prime Minister's Address to MPs
+W2179,MEA-1998-8,1998,MEA-1998-I0052,1,1,indian_exec,domestic,INDIA,Planned series of Nuclear Tests Completed
+W2187,MEA-1990-4,1990,MEA-1990-I0187,0,1,joint,domestic,UNION OF SOVIET SOCIALIST REPUBLICS,Indo-Soviet Statement
+W2193,MEA-1992-31,1992,MEA-1992-I0155,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Transfer of Technology
+W2200,MEA-1996-25,1996,MEA-1996-I0129,0,1,indian_exec,multilateral,INDIA,Statement in C.D. Plenary on CTBT
+W2201,MEA-1991-19,1991,MEA-1991-I0177,1,1,indian_exec,domestic,NPT,"Spokesman response to a question regarding NPT made on Aug 13, 1991:Spokesman drew attention of"
+W2207,MEA-1967-50,1967,MEA-1967-I0100,1,1,indian_exec,multilateral,DISARMAMENT CONFERENCE,Shri V. C. Trivedi's Statement on Non-proliferation of Nuclear Weapons.
+W2208,MEA-1978-52,1978,MEA-1978-I0201,0,1,indian_exec,multilateral,NON-ALIGNMENT,Shri Vajpayee's Speech at Belgrade Conference
+W2209,MEA-1998-72,1998,MEA-1998-I0182,1,1,indian_exec,domestic,INDIA,"Prime Minister's Statement in Parliament on ""Bilateral Talks with United States (15th December 1998)"
+W2214,MEA-1988-27,1988,MEA-1988-I0128,0,1,indian_exec,bilateral,SINGAPORE,Banquet Speech by the Prime Minister in Honour of SingaporePremier
+W2217,MEA-1995-29,1995,MEA-1995-I0324,0,1,indian_exec,multilateral,ANNEXURE IV,"Statement by External Affairs Minister Shri Pranab Mukherjee atUN General Assembly Mr. President, It gives me great pleasure to congratulate you on your election"
+W2218,MEA-1966-58,1966,MEA-1966-I0088,0,1,indian_exec,multilateral,DISARMAMENT CONFERENCE,Shri V. C. Trivedi's Statement on Nuclear Weapon Tests
+W2225,MEA-1992-28,1992,MEA-1992-I0128,0,1,indian_exec,domestic,UNITED STATES OF AMERICA,"Suo Moto Statement by Shri Edaurdo Faleiro, Minister of Statefor External Affairs in the Rajya Sabha Lok Sabha"
+W2226,MEA-1999-4,1999,MEA-1999-I0010,0,1,joint,bilateral,UNITED STATES OF AMERICA,Indo-US Dialogue
+W2230,MEA-1993-12,1993,MEA-1993-I0103,1,1,indian_exec,domestic,KOREA,Visit of DPRK Delegation to India
+W2238,MEA-1968-2,1968,MEA-1968-I0016,0,1,indian_exec,bilateral,YUGOSLAVIA,President's Speech at Banquet in honour of President Tito
+W2240,MEA-1998-22,1998,MEA-1998-I0078,0,1,indian_exec,bilateral,PAKISTAN,Indo-Pak Foreign Secretary talks
+W2245,MEA-1989-11,1989,MEA-1989-I0037,0,1,unknown,multilateral,INTERNATIONAL ORGANISATIONS,Disarmament Conference at Geneva
+W2250,MEA-1993-23,1993,MEA-1993-I0323,0,1,indian_exec,domestic,LATIN AMERICAN STATES,"Minister of State for External Affairs, Shri Salman Khurshid Visits Argentina"
+W2251,MEA-1966-117,1966,MEA-1966-I0188,0,1,indian_exec,multilateral,INDIA IN THE UNITED NATIONS,Shri V. C. Trivedi's Statement in the Political Committee on General and Complete
+W2253,MEA-1993-10,1993,MEA-1993-I0084,0,1,indian_exec,bilateral,PRESIDENT'S SPEECH,"President's Speech at the time of Presentation of 1990 Jawaharlal Nehru Award to Dr. Helmut Kohl While conferring the 1990 Jawaharlal Nehru Award for International Understanding upon Dr. Helmut Kohl, Chancellor,"
+W2258,MEA-1982-26,1982,MEA-1982-I0102,0,1,indian_exec,multilateral,INDIA IN UNITED NATIONS ORGANISATION,External Affairs Minister's Address to Second Special Sessionon Disarmament
+W2260,MEA-1998-43,1998,MEA-1998-I0119,0,1,indian_exec,multilateral,MULTILATERAL,Address by the Prime Minister of India at the XII NAM Summit at Durban
+W2262,MEA-1993-11,1993,MEA-1993-I0103,0,1,indian_exec,domestic,KOREA,Visit of DPRK Delegation to India
+W2275,MEA-1995-9,1995,MEA-1995-I0102,1,1,joint,domestic,COLOMBIA,Joint Press Statement between the Republic of Colombia on theoccasion of the official visit of the Minister of ExternalRelations of the Republic of Colombia
+W2284,MEA-1978-29,1978,MEA-1978-I0139,1,1,indian_exec,domestic,INDIA AND ATOMIC ENERGY,India's Cooperation with Foreign Countries in Peaceful Uses of Atomic Energy
+W2291,MEA-1967-4,1967,MEA-1967-I0015,1,1,joint,bilateral,CANADA,Indo-Canadian Agreement for Construction of Nuclear Power Station
+W2296,MEA-1985-29,1985,MEA-1985-I0047,0,1,indian_exec,multilateral,DISARMAMENT,One Day Seminar on Non-Alignment and Disarmament -- Key NoteAddress by Shri Romesh Bhandari
+W2306,MEA-1989-48,1989,MEA-1989-I0216,0,1,unknown,multilateral,INTERNATIONAL ORGANISATIONS,Declaration The following is the text of a Declaration made at the Ninth
+W2307,MEA-1967-45,1967,MEA-1967-I0089,0,1,indian_exec,multilateral,DISARMAMENT CONFERENCE,Shri V. C. Trivedi's Statement in Eighteen Nation Committee on Disarmament
+W2313,MEA-1994-16,1994,MEA-1994-I0131,1,1,indian_exec,domestic,CHINA,Indian Science and Technology Exhibition opens in ShanghaiExhibition Centre
+W2315,MEA-1988-32,1988,MEA-1988-I0149,0,1,indian_exec,domestic,HOME AND FOREIGN AFFAIRS,Prime Minister's Speech During Debate on Demands for Grants
+W2316,MEA-1998-25,1998,MEA-1998-I0082,0,1,indian_exec,multilateral,MULTILATERAL,Resolution adopted by U.N. Security Council
+W2318,MEA-1998-64,1998,MEA-1998-I0173,0,1,indian_exec,domestic,U.S.A.,Indo-US Economic Relation Following is the text of a statement of the Official Spokesman issued at New
+W2319,MEA-1983-58,1983,MEA-1983-I0182,0,1,indian_exec,domestic,CHOGM,Commonwealth Heads of Government Meeting in New Delhi -- Statement by External Affairs Minister in Parliament
+W2321,MEA-1998-54,1998,MEA-1998-I0148,0,1,indian_exec,multilateral,UNITED NATIONS,"Statement by H.E. Mr. Sharad Pawar, Member of Parliament, Leader of the Opposition in the Lok Sabha at the General Debate of the First Committee at New York"
+W2323,MEA-1989-55,1989,MEA-1989-I0239,0,1,indian_exec,multilateral,INTERNATIONAL ORGANISATIONS,EAM's Speech at the UN General Assembly
+W2324,MEA-1996-9,1996,MEA-1996-I0068,0,1,other,unknown,March,Volume No XLII No 3
+W2327,MEA-1998-11,1998,MEA-1998-I0054,1,1,indian_exec,domestic,INDIA,Press Statement by Shri Jaswant Singh
+W2328,MEA-1990-12,1990,MEA-1990-I0233,0,1,indian_exec,multilateral,UNESCO,International Atomic Energy Agency General Conference at Vienna
+W2332,MEA-1984-51,1984,MEA-1984-I0165,0,1,indian_exec,bilateral,NON-ALIGNMENT,Observance of Non-Alignment Day
+W2336,MEA-1974-6,1974,MEA-1974-I0047,0,1,joint,bilateral,AUSTRALIA,Press Communique on Indo-Australian Official Consultations
+W2345,MEA-1967-9,1967,MEA-1967-I0029,0,1,joint,bilateral,IRAQ,Joint Communique on Iraqi Foreign Minister's Visit to India
+W2347,MEA-1962-33,1962,MEA-1962-I0049,1,1,indian_exec,domestic,INTERNATIONAL AFFAIRS,Prime Minister's Reply to Lok Sabha Debate on President's Address
+W2348,MEA-1981-14,1981,MEA-1981-I0055,0,1,indian_exec,domestic,HOME AND FOREIGN AFFAIRS,Minister of External Affairs P. V. Narasimha Rao's Statement in Lok Sabha on Supply of Arms to Pakistan by U.S.A.
+W2350,MEA-1988-40,1988,MEA-1988-I0192,0,1,other,unknown,June,Volume No XXXIV NO 6
+W2354,MEA-1984-55,1984,MEA-1984-I0183,0,1,indian_exec,multilateral,NON-ALIGNMENT,Shri Mirdha Inaugurates National Seminar
+W2355,MEA-1980-21,1980,MEA-1980-I0209,0,1,indian_exec,multilateral,INDIA AND UNITED NATIONS ORGANISATION,Minister of External Affairs P. V. Narasimha Rao's Statement at 35th Assembly
+W2356,MEA-1989-52,1989,MEA-1989-I0227,0,1,indian_exec,bilateral,PRESIDENT'S TOUR ABROAD,President's Address at Institut for Ausland Politik
+W2357,MEA-1972-16,1972,MEA-1972-I0105,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Prime Minister's Address at U.N. Conference on Human Environment
+W2367,MEA-1991-6,1991,MEA-1991-I0117,1,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Indian Parliamentary Delegation to Pyongyang
+W2369,MEA-1991-28,1991,MEA-1991-I0186,0,1,indian_exec,bilateral,PRIME MINISTER'S SPEECHES,"Address of Prime Minister while Releasing the Book on Rajiv Gandhi's Selected Speeches and Thoughts Releasing the book on Rajiv Gandhi's Seleced Speeches and Selected Thoughts, published by the Publication Division, the"
+W2371,MEA-1968-54,1968,MEA-1968-I0096,0,1,indian_exec,bilateral,UNION OF SOVIET SOCIALIST REPUBLICS,President's Speech at State Luncheon
+W2373,MEA-1995-16,1995,MEA-1995-I0237,0,1,indian_exec,domestic,UNITED STATES OF AMERICA,Meeting of Parliamentary Consultative Committee on Indo-USRelations
+W2376,MEA-1994-12,1994,MEA-1994-I0081,0,1,other,unknown,April,Volume No XL NO 4
+W2380,MEA-1992-29,1992,MEA-1992-I0128,0,1,indian_exec,domestic,UNITED STATES OF AMERICA,"Suo Moto Statement by Shri Edaurdo Faleiro, Minister of Statefor External Affairs in the Rajya Sabha Lok Sabha"
+W2382,MEA-1962-70,1962,MEA-1962-I0108,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Shri Arthur Lail's Statement on Suspension A Nuclear Tests
+W2386,MEA-1980-18,1980,MEA-1980-I0203,0,1,joint,bilateral,CYPRUS,India-Cyprus Joint Communique
+W2387,MEA-1980-11,1980,MEA-1980-I0157,0,1,indian_exec,domestic,HOME AND FOREIGN AFFAIRS,Minister of External Affairs P. V. Narasimha Rao Initiates Discussion
+W2392,MEA-1982-65,1982,MEA-1982-I0154,0,1,indian_exec,multilateral,UNITED NATIONS ORGANISATION,External Affairs Minister P. V. Narasimha Rao's Address toThrity seventh Session of U.N. General Assembly
+W2401,MEA-1998-63,1998,MEA-1998-I0160,1,1,indian_exec,bilateral,IRAQ,Iraq development
+W2402,MEA-1997-1,1997,MEA-1997-I0000,0,1,other,bilateral,FRONT MATTER,
+W2405,MEA-1998-26,1998,MEA-1998-I0082,0,1,indian_exec,multilateral,MULTILATERAL,Resolution adopted by U.N. Security Council
+W2407,MEA-1998-12,1998,MEA-1998-I0056,1,1,indian_exec,domestic,INDIA,Suo Moto Statement by Prime Minister Shri Atal Behari Vajpayee
+W2410,MEA-1989-35,1989,MEA-1989-I0183,1,1,other,unknown,August,Volume No XXXV NO 8
+W2416,MEA-1990-5,1990,MEA-1990-I0209,0,1,indian_exec,domestic,UNION OF SOVIET SOCIALIST REPUBLICS,Special Postage Stamp on 'Indo-Soviet Issue'
+W2417,MEA-1995-19,1995,MEA-1995-I0248,0,1,indian_exec,bilateral,MALAYSIA,Prime Minister Rao Calls for a World Order free from Politicalpower play
+W2430,MEA-1977-8,1977,MEA-1977-I0049,0,1,joint,bilateral,UNION OF SOVIET SOCIALIST REPUBLICS,Indo-U.S.S.R. Joint Communique
+W2436,MEA-1979-42,1979,MEA-1979-I0122,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Prime Minister's Address to SEA Regional Conference of W.H.O.
+W2441,MEA-1993-7,1993,MEA-1993-I0075,0,1,indian_exec,domestic,OFFICIAL SPOKESMAN'S STATEMENTS,Parliamentary Consultative Committee Meeting
+W2444,MEA-1979-48,1979,MEA-1979-I0131,0,1,indian_exec,multilateral,INDIA AND THE UNITED NATIONS,Foreign Minister's Address at United Nations General Assembly
